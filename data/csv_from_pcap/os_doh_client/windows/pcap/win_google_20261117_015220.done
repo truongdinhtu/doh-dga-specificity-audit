@@ -1,0 +1,12 @@
+{
+    "blocks_json":  "win_google_20261117_015220_gen/blocks_20261117_032247.json",
+    "seed":  1116903790,
+    "resolver_ip":  "8.8.8.8",
+    "finished_utc":  "2026-11-16T20:24:02.4165156Z",
+    "started_utc":  "2026-11-16T18:52:39.3866835Z",
+    "session_id":  "win_google_20261117_015220",
+    "os_build":  "26200",
+    "host":  "WIN-3OGLPBHB9VO",
+    "resolver":  "google",
+    "generator_rc":  0
+}

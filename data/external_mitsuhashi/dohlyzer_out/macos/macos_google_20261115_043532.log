@@ -1,0 +1,93 @@
+reading from file /pcap/macos_google_20261115_043532.pcapng, link-type EN10MB (Ethernet), snapshot length 524288
+/opt/dohlyzer/meter/features/packet_length.py:87: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = int(stat.mode(self.get_packet_length())[0])
+/opt/dohlyzer/meter/features/packet_time.py:114: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self._get_packet_times())[0])
+/opt/dohlyzer/meter/features/response_time.py:77: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self.get_dif())[0])
+Packet count: 1642
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 2820
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 4686
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 5491
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 5577
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 6774
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 7490
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 8811
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 10000
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 1
+Packet count: 10920
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 11935
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 12812
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 14220
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 14625
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 15870
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 16416
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 17546
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 18176
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 19433
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 20000
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 1
+Packet count: 20188
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 21535
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 23069
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 24462
+Garbage Collection Began. Flows = 4
+Garbage Collection Finished. Flows = 0
+Packet count: 25764
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 27059
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 27597
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 28921
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0

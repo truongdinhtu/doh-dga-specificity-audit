@@ -1,0 +1,142 @@
+{
+ "model_B_F1": 0.9937,
+ "curl": {
+  "n": 616,
+  "sessions": 8,
+  "Bpp_ab": 91.04,
+  "FPR": 0.9205,
+  "ci95_session": [
+   0.8328,
+   0.9866
+  ],
+  "session_min": 0.64,
+  "session_max": 1.0,
+  "sessions_below_0.90": 2,
+  "per_session": {
+   "31_adguard_curl_1": 1.0,
+   "31_adguard_curl_2": 0.92,
+   "35_cloudflare_curl_1": 1.0,
+   "35_cloudflare_curl_2": 0.9467,
+   "39_google_curl_1": 1.0,
+   "39_google_curl_2": 0.64,
+   "43_alidns_curl_1": 1.0,
+   "43_alidns_curl_2": 0.8696
+  }
+ },
+ "h2": {
+  "n": 600,
+  "sessions": 8,
+  "Bpp_ab": 75.04,
+  "FPR": 0.9917,
+  "ci95_session": [
+   0.9817,
+   0.9983
+  ],
+  "session_min": 0.96,
+  "session_max": 1.0,
+  "sessions_below_0.90": 0,
+  "per_session": {
+   "30_adguard_h2_1": 1.0,
+   "30_adguard_h2_2": 1.0,
+   "34_cloudflare_h2_1": 1.0,
+   "34_cloudflare_h2_2": 0.96,
+   "38_google_h2_1": 1.0,
+   "38_google_h2_2": 1.0,
+   "42_alidns_h2_1": 0.9867,
+   "42_alidns_h2_2": 0.9867
+  }
+ },
+ "h2dnspython": {
+  "n": 1199,
+  "sessions": 8,
+  "Bpp_ab": 69.03,
+  "FPR": 0.9967,
+  "ci95_session": [
+   0.9917,
+   1.0
+  ],
+  "session_min": 0.9867,
+  "session_max": 1.0,
+  "sessions_below_0.90": 0,
+  "per_session": {
+   "29_adguard_h2dnspython_1": 1.0,
+   "29_adguard_h2dnspython_2": 0.9867,
+   "33_cloudflare_h2dnspython_1": 1.0,
+   "33_cloudflare_h2dnspython_2": 1.0,
+   "37_google_h2dnspython_1": 1.0,
+   "37_google_h2dnspython_2": 1.0,
+   "41_quad9_h2dnspython_1": 1.0,
+   "41_quad9_h2dnspython_2": 0.9867
+  }
+ },
+ "kdig": {
+  "n": 1209,
+  "sessions": 8,
+  "Bpp_ab": 71.69,
+  "FPR": 0.962,
+  "ci95_session": [
+   0.9089,
+   1.0
+  ],
+  "session_min": 0.7867,
+  "session_max": 1.0,
+  "sessions_below_0.90": 1,
+  "per_session": {
+   "28_adguard_kdig_1": 1.0,
+   "28_adguard_kdig_2": 0.7867,
+   "32_cloudflare_kdig_1": 1.0,
+   "32_cloudflare_kdig_2": 1.0,
+   "36_google_kdig_1": 1.0,
+   "36_google_kdig_2": 1.0,
+   "40_quad9_kdig_1": 1.0,
+   "40_quad9_kdig_2": 0.9108
+  }
+ },
+ "All": {
+  "n": 3624,
+  "sessions": 32,
+  "Bpp_ab": 74.65,
+  "FPR": 0.9713,
+  "ci95_session": [
+   0.946,
+   0.9918
+  ],
+  "session_min": 0.64,
+  "session_max": 1.0,
+  "sessions_below_0.90": 3,
+  "per_session": {
+   "28_adguard_kdig_1": 1.0,
+   "28_adguard_kdig_2": 0.7867,
+   "29_adguard_h2dnspython_1": 1.0,
+   "29_adguard_h2dnspython_2": 0.9867,
+   "30_adguard_h2_1": 1.0,
+   "30_adguard_h2_2": 1.0,
+   "31_adguard_curl_1": 1.0,
+   "31_adguard_curl_2": 0.92,
+   "32_cloudflare_kdig_1": 1.0,
+   "32_cloudflare_kdig_2": 1.0,
+   "33_cloudflare_h2dnspython_1": 1.0,
+   "33_cloudflare_h2dnspython_2": 1.0,
+   "34_cloudflare_h2_1": 1.0,
+   "34_cloudflare_h2_2": 0.96,
+   "35_cloudflare_curl_1": 1.0,
+   "35_cloudflare_curl_2": 0.9467,
+   "36_google_kdig_1": 1.0,
+   "36_google_kdig_2": 1.0,
+   "37_google_h2dnspython_1": 1.0,
+   "37_google_h2dnspython_2": 1.0,
+   "38_google_h2_1": 1.0,
+   "38_google_h2_2": 1.0,
+   "39_google_curl_1": 1.0,
+   "39_google_curl_2": 0.64,
+   "40_quad9_kdig_1": 1.0,
+   "40_quad9_kdig_2": 0.9108,
+   "41_quad9_h2dnspython_1": 1.0,
+   "41_quad9_h2dnspython_2": 0.9867,
+   "42_alidns_h2_1": 0.9867,
+   "42_alidns_h2_2": 0.9867,
+   "43_alidns_curl_1": 1.0,
+   "43_alidns_curl_2": 0.8696
+  }
+ }
+}

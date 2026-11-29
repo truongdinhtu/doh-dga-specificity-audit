@@ -1,0 +1,99 @@
+reading from file /pcap/macos_cloudflare_20261115_195033.pcapng, link-type EN10MB (Ethernet), snapshot length 524288
+Packet count: 819
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 1910
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 2246
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 2873
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 3533
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 4242
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 4916
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 5139
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 5920
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 6311
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 7231
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 7574
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 8333
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 8463
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 9551
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 10000
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 1
+Packet count: 10523
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 11532
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 11960
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 12745
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 12867
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 13700
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 14340
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 14997
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 15548
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 16035
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 16179
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 16880
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 17334
+Garbage Collection Began. Flows = 2
+Garbage Collection Finished. Flows = 0
+Packet count: 18320
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+/opt/dohlyzer/meter/features/packet_length.py:87: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = int(stat.mode(self.get_packet_length())[0])
+/opt/dohlyzer/meter/features/packet_time.py:114: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self._get_packet_times())[0])
+/opt/dohlyzer/meter/features/response_time.py:77: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self.get_dif())[0])

@@ -1,0 +1,32 @@
+{
+ "blocks_json": "win_quad9_20261117_084455_gen/blocks_20261117_101523.json",
+ "seed": 1116973025,
+ "resolver_ip": "9.9.9.9",
+ "finished_utc": "2026-11-17T03:16:39.9955437Z",
+ "started_utc": "2026-11-17T01:45:14.8223255Z",
+ "session_id": "win_quad9_20261117_084455",
+ "os_build": "26200",
+ "host": "WIN-3OGLPBHB9VO",
+ "resolver": "quad9",
+ "generator_rc": 0,
+ "pilot": false,
+ "precheck": {
+  "tcp_resolver": 57,
+  "tcp_other_resolvers": 0,
+  "quic": 0,
+  "port53": 0,
+  "dot853": 0
+ },
+ "capture": "pktmon (in VM), as original",
+ "pcap": "win_quad9_20261117_084455.pcapng",
+ "pcap_sha256": "245fa7afd79228e589dd3f9b4a68c5037fb40d35532e044eb60db54e4ddf0a87",
+ "resolver_tcp_packets": 65276,
+ "resolver_quic_packets": 0,
+ "port53_packets_in_capture": 16,
+ "audit_bridge_pcap": "win_quad9_20261117_084455_bridge.pcapng",
+ "audit_bridge_sha256": "5d55e8ea6de2939e7d1ca5fa4d0e8253363af9e3c32c1c52ef2a3fd0cf5820a7",
+ "audit_bridge_resolver_tcp": 16319,
+ "audit_bridge_quic": 0,
+ "audit_bridge_port53": 4,
+ "collected_utc": "2026-11-17T03:17:43.628421+00:00"
+}

@@ -1,0 +1,26 @@
+{
+ "L7": {
+  "n": 3369,
+  "Bpp_ab": 46.6,
+  "micro": 0.9881,
+  "macro": 0.9804,
+  "per_family": {
+   "padcrypt": 0.9937,
+   "sisron": 0.9879,
+   "tinba": 0.9972,
+   "zloader": 0.9431
+  }
+ },
+ "L3": {
+  "n": 3369,
+  "Bpp_ab": 98.65,
+  "micro": 0.2259,
+  "macro": 0.4009,
+  "per_family": {
+   "padcrypt": 0.0032,
+   "sisron": 0.9838,
+   "tinba": 0.0017,
+   "zloader": 0.615
+  }
+ }
+}

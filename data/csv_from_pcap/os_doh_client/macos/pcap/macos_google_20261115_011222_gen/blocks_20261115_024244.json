@@ -1,0 +1,191 @@
+{
+ "started_utc": "2026-11-14T18:12:35.047224+00:00",
+ "args": {
+  "blocks": 8,
+  "block_seconds": 150,
+  "gap_seconds": 200,
+  "cadence": [
+   0.3,
+   1.2
+  ],
+  "seed": 1114899792,
+  "out": "/Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_011222_gen"
+ },
+ "order": [
+  "benign",
+  "benign",
+  "benign",
+  "dga",
+  "dga",
+  "dga",
+  "benign",
+  "benign",
+  "benign",
+  "dga",
+  "dga",
+  "dga",
+  "dga",
+  "benign",
+  "benign",
+  "dga"
+ ],
+ "hostname": "Tiger-Mac.local",
+ "resolver_config": "DNS configuration\n\nresolver #1\n  search domain[0] : lan\n  nameserver[0] : 2001:4860:4860::8888\n  nameserver[1] : 2001:4860:4860::8844\n  nameserver[2] : 192.168.1.1\n  if_index : 11 (en0)\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000002 (Reachable)\n\nresolver #2\n  domain   : placeholder-19109.hostname.internal\n  nameserver[0] : 127.0.0.1\n  port     : 1\n  flags    : Supplemental, Request A records, Request AAAA records\n  reach    : 0x00030002 (Reachable,Local Address,Directly Reachable Address)\n  order    : 101600\n\nresolver #3\n  domain   : local\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 300000\n\nresolver #4\n  domain   : 254.169.in-addr.arpa\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 300200\n\nresolver #5\n  domain   : 8.e.f.ip6.arpa\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 300400\n\nresolver #6\n  domain   : 9.e.f.ip6.arpa\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 300600\n\nresolver #7\n  domain   : a.e.f.ip6.arpa\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 300800\n\nresolver #8\n  domain   : b.e.f.ip6.arpa\n  options  : mdns\n  timeout  : 5\n  flags    : Request A records, Request AAAA records\n  reach    : 0x00000000 (Not Reachable)\n  order    : 301000\n\nDNS configuration (for scoped queries)\n\nresolver #1\n  search domain[0] : lan\n  nameserver[0] : 2001:4860:4860::8888\n  nameserver[1] : 2001:4860:4860::8844\n  nameserver[2] : 192.168.1.1\n  if_index : 11 (en0)\n  flags    : Scoped, Request A records, Request AAAA records\n  reach    : 0x00000002 (Reachable)\n",
+ "blocks": [
+  {
+   "label": "benign",
+   "t_start": 1794679955.052646,
+   "t_end": 1794680105.517866,
+   "n_lookups": 177,
+   "rc": {
+    "ok": 156,
+    "gai:8": 21
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794680305.574501,
+   "t_end": 1794680455.606445,
+   "n_lookups": 166,
+   "rc": {
+    "ok": 141,
+    "gai:8": 25
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794680655.714724,
+   "t_end": 1794680806.450228,
+   "n_lookups": 172,
+   "rc": {
+    "ok": 141,
+    "gai:8": 31
+   }
+  },
+  {
+   "label": "dga:flubot",
+   "t_start": 1794681006.588912,
+   "t_end": 1794681157.489238,
+   "n_lookups": 162,
+   "rc": {
+    "gai:8": 162
+   }
+  },
+  {
+   "label": "dga:zloader",
+   "t_start": 1794681357.640415,
+   "t_end": 1794681507.6714282,
+   "n_lookups": 173,
+   "rc": {
+    "gai:8": 173
+   }
+  },
+  {
+   "label": "dga:qsnatch",
+   "t_start": 1794681707.825276,
+   "t_end": 1794681858.2812328,
+   "n_lookups": 165,
+   "rc": {
+    "gai:8": 154,
+    "ok": 11
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794682058.441642,
+   "t_end": 1794682208.709845,
+   "n_lookups": 169,
+   "rc": {
+    "ok": 149,
+    "gai:8": 20
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794682408.8341491,
+   "t_end": 1794682559.170828,
+   "n_lookups": 173,
+   "rc": {
+    "ok": 139,
+    "gai:8": 34
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794682759.332546,
+   "t_end": 1794682909.904963,
+   "n_lookups": 160,
+   "rc": {
+    "ok": 138,
+    "gai:8": 22
+   }
+  },
+  {
+   "label": "dga:qsnatch",
+   "t_start": 1794683109.97129,
+   "t_end": 1794683260.739383,
+   "n_lookups": 166,
+   "rc": {
+    "gai:8": 148,
+    "ok": 18
+   }
+  },
+  {
+   "label": "dga:bazarbackdoor",
+   "t_start": 1794683460.9010408,
+   "t_end": 1794683611.001778,
+   "n_lookups": 177,
+   "rc": {
+    "gai:8": 177
+   }
+  },
+  {
+   "label": "dga:flubot",
+   "t_start": 1794683811.1394079,
+   "t_end": 1794683961.409494,
+   "n_lookups": 160,
+   "rc": {
+    "gai:8": 160
+   }
+  },
+  {
+   "label": "dga:zloader",
+   "t_start": 1794684161.576252,
+   "t_end": 1794684311.941052,
+   "n_lookups": 170,
+   "rc": {
+    "gai:8": 170
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794684512.106715,
+   "t_end": 1794684662.2869272,
+   "n_lookups": 167,
+   "rc": {
+    "ok": 142,
+    "gai:8": 25
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794684862.440976,
+   "t_end": 1794685013.314579,
+   "n_lookups": 170,
+   "rc": {
+    "ok": 138,
+    "gai:8": 32
+   }
+  },
+  {
+   "label": "dga:flubot",
+   "t_start": 1794685213.3828359,
+   "t_end": 1794685364.056242,
+   "n_lookups": 166,
+   "rc": {
+    "gai:8": 166
+   }
+  }
+ ],
+ "finished_utc": "2026-11-14T19:42:44.058589+00:00"
+}

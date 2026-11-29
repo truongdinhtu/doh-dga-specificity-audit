@@ -1,0 +1,73 @@
+[1;33m[WRN][0m [0;33mRunning Tranalyzer as root on a pcap is not recommended[0m
+================================================================================
+Tranalyzer 0.9.4 (Anteater), Cobra. PID: 520, Prio: 0, SID: 666
+================================================================================
+Date: 1794872367.000479841 sec (Mon 16 Nov 2026 23:39:27 UTC)
+[1;34m[INF][0m [0;34mCreating flows for L2, IPv4, IPv6[0m
+[1;33m[WRN][0m [0;33mPCAP-NG, so *percentage completed* in end report might be less than 100%, will be fixed in a later version[0m
+Active plugins:
+    01: basicFlow, 0.9.4
+    02: basicStats, 0.9.4
+    03: tcpFlags, 0.9.4
+    04: txtSink, 0.9.4
+[1;34m[INF][0m [0;34mIPv4 Ver: 6, Rev: 17072025, Range Mode: 0, subnet ranges loaded: 7243401 (7.24 M)[0m
+[1;34m[INF][0m [0;34mIPv6 Ver: 6, Rev: 17072025, Range Mode: 0, subnet ranges loaded: 1422146 (1.42 M)[0m
+Processing file: win_cloudflare_20261117_000918.pcapng
+[1;34m[INF][0m [0;34mBPF: (tcp port 443) or (vlan and tcp port 443)[0m
+Link layer type: Ethernet [EN10MB/1]
+Snapshot length: 262144 (262.14 K)
+Dump start: 1794848982.752279000 sec (Mon 16 Nov 2026 17:09:42 GMT)
+Dump stop : 1794854388.569034000 sec (Mon 16 Nov 2026 18:39:48 GMT)
+Total dump duration: 5405.816755000 sec (1h 30m 5s)
+Finished processing. Elapsed time: 0.226081143 sec
+Finished unloading flow memory. Time: 0.226094512 sec
+Percentage completed: 87.58%
+Number of processed packets: 19995 (20.00 K)
+Number of processed bytes: 2120385 (2.12 M)
+Number of raw bytes: 2120385 (2.12 M)
+Number of pad bytes: 15372 (15.37 K)
+Number of pcap bytes: 2786328 (2.79 M)
+Number of IPv4 packets: 19995 (20.00 K) [100.00%]
+Number of A packets: 9998 (10.00 K) [50.00%]
+Number of B packets: 9997 (10.00 K) [50.00%]
+Number of A bytes: 882443 (882.44 K) [41.62%]
+Number of B bytes: 1237942 (1.24 M) [58.38%]
+<A packet load>: 88.26
+<B packet load>: 123.83
+--------------------------------------------------------------------------------
+[1mbasicStats:[0m Flow max(pktload): 140
+[1mbasicStats:[0m Flow max(b/s), pkts: 725435 (725.43 Kb/s), 3
+[1mbasicStats:[0m Biggest L3 flow talker: 1.1.1.1 (AU): 678 [3.39%] packets
+[1mbasicStats:[0m Biggest L3 flow talker: 1.1.1.1 (AU): 48868 (48.87 K) [2.30%] bytes
+[1mtcpFlags:[0m Aggregated ipFlags=0x4040
+[1mtcpFlags:[0m Aggregated tcpFStat=0x5201
+[1mtcpFlags:[0m Aggregated tcpFlags=0x031b
+[1mtcpFlags:[0m Aggregated ipToS=0x08
+--------------------------------------------------------------------------------
+Headers count: min: 3, max: 3, avg: 3.00
+Number of TCP packets: 19995 (20.00 K) [100.00%]
+Number of TCP bytes: 2120385 (2.12 M) [100.00%]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Number of processed      flows: 86
+Number of processed IPv4 flows: 86 [100.00%]
+Number of processed A    flows: 43 [50.00%]
+Number of processed B    flows: 43 [50.00%]
+Number of request        flows: 43 [50.00%]
+Number of reply          flows: 43 [50.00%]
+Total   A/B    flow asymmetry: 0.00
+Total req/rply flow asymmetry: 0.00
+Number of processed A+B packets/A+B flows: 232.50
+Number of processed A   packets/A   flows: 232.51
+Number of processed   B packets/  B flows: 232.49
+Number of processed total packets/s: 3.70
+Number of processed A+B   packets/s: 3.70
+Number of processed A     packets/s: 1.85
+Number of processed   B   packets/s: 1.85
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<Number of processed flows/s>: 0.02
+<Bandwidth>: 3115 b/s (3.12 Kb/s)
+<Raw bandwidth>: 3138 b/s (3.14 Kb/s)
+Max number of flows in memory: 6 [0.00%]
+Memory usage: 0.01 GB [0.91%]
+Aggregated flowStat=0x0400020000004000
+[1;34m[INF][0m [0;34mIPv4 flows[0m

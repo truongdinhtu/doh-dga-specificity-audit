@@ -1,0 +1,203 @@
+{
+ "started_utc": "2026-11-16T10:11:37.356710+00:00",
+ "args": {
+  "blocks": 8,
+  "block_seconds": 150,
+  "gap_seconds": 200,
+  "cadence": [
+   0.3,
+   1.2
+  ],
+  "seed": 1116059684,
+  "out": "C:\\doh_audit\\out\\win_quad9_20261116_171114_gen"
+ },
+ "order": [
+  "dga",
+  "dga",
+  "dga",
+  "benign",
+  "dga",
+  "benign",
+  "dga",
+  "benign",
+  "benign",
+  "dga",
+  "benign",
+  "dga",
+  "benign",
+  "dga",
+  "benign",
+  "benign"
+ ],
+ "hostname": "WIN-3OGLPBHB9VO",
+ "platform": "win32",
+ "blocks": [
+  {
+   "label": "dga:zloader",
+   "t_start": 1794823897.3567107,
+   "t_end": 1794824047.9162827,
+   "n_lookups": 198,
+   "rc": {
+    "gai:11001": 198
+   }
+  },
+  {
+   "label": "dga:qsnatch",
+   "t_start": 1794824248.0309489,
+   "t_end": 1794824401.036473,
+   "n_lookups": 197,
+   "rc": {
+    "gai:11001": 170,
+    "ok": 25,
+    "gai:11002": 2
+   }
+  },
+  {
+   "label": "dga:bazarbackdoor",
+   "t_start": 1794824601.0639753,
+   "t_end": 1794824751.253154,
+   "n_lookups": 190,
+   "rc": {
+    "gai:11001": 190
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794824951.2761948,
+   "t_end": 1794825101.6125543,
+   "n_lookups": 199,
+   "rc": {
+    "ok": 160,
+    "gai:11001": 37,
+    "gai:11004": 1,
+    "gai:11002": 1
+   }
+  },
+  {
+   "label": "dga:zloader",
+   "t_start": 1794825301.6585493,
+   "t_end": 1794825451.80971,
+   "n_lookups": 209,
+   "rc": {
+    "gai:11001": 208,
+    "ok": 1
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794825651.8337913,
+   "t_end": 1794825802.212083,
+   "n_lookups": 199,
+   "rc": {
+    "ok": 163,
+    "gai:11001": 36
+   }
+  },
+  {
+   "label": "dga:bazarbackdoor",
+   "t_start": 1794826002.2800004,
+   "t_end": 1794826152.960287,
+   "n_lookups": 196,
+   "rc": {
+    "gai:11001": 196
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794826353.0184872,
+   "t_end": 1794826503.551246,
+   "n_lookups": 193,
+   "rc": {
+    "ok": 160,
+    "gai:11001": 33
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794826703.5821412,
+   "t_end": 1794826853.644324,
+   "n_lookups": 197,
+   "rc": {
+    "gai:11001": 38,
+    "ok": 158,
+    "gai:11002": 1
+   }
+  },
+  {
+   "label": "dga:qsnatch",
+   "t_start": 1794827053.9778073,
+   "t_end": 1794827203.9847882,
+   "n_lookups": 178,
+   "rc": {
+    "gai:11002": 3,
+    "gai:11001": 169,
+    "ok": 6
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794827405.2093537,
+   "t_end": 1794827555.4163866,
+   "n_lookups": 204,
+   "rc": {
+    "gai:11001": 32,
+    "ok": 167,
+    "gai:11004": 2,
+    "gai:11002": 3
+   }
+  },
+  {
+   "label": "dga:flubot",
+   "t_start": 1794827755.6745822,
+   "t_end": 1794827905.8316946,
+   "n_lookups": 207,
+   "rc": {
+    "gai:11001": 207
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794828105.8630428,
+   "t_end": 1794828256.2792382,
+   "n_lookups": 198,
+   "rc": {
+    "ok": 172,
+    "gai:11001": 24,
+    "gai:11002": 2
+   }
+  },
+  {
+   "label": "dga:qsnatch",
+   "t_start": 1794828456.3693235,
+   "t_end": 1794828608.1163013,
+   "n_lookups": 187,
+   "rc": {
+    "gai:11001": 175,
+    "gai:11002": 2,
+    "ok": 10
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794828808.1511984,
+   "t_end": 1794828958.6578386,
+   "n_lookups": 201,
+   "rc": {
+    "ok": 158,
+    "gai:11001": 42,
+    "gai:11002": 1
+   }
+  },
+  {
+   "label": "benign",
+   "t_start": 1794829158.6700108,
+   "t_end": 1794829309.3713377,
+   "n_lookups": 190,
+   "rc": {
+    "gai:11001": 22,
+    "ok": 168
+   }
+  }
+ ],
+ "finished_utc": "2026-11-16T11:41:49.375463+00:00"
+}

@@ -1,0 +1,7 @@
+{
+ "port53_query_names": [],
+ "port53_non_bootstrap": [],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [],
+ "good": true
+}

@@ -1,0 +1,51 @@
+{
+ "n": 24019,
+ "n_benign": 19807,
+ "n_malicious": 4212,
+ "variants": {
+  "28_tableI": {
+   "features": [
+    "FlowBytesSent",
+    "FlowSentRate",
+    "FlowBytesReceived",
+    "FlowReceivedRate",
+    "PacketLengthVariance",
+    "PacketLengthStandardDeviation",
+    "PacketLengthMean",
+    "PacketLengthMedian",
+    "PacketLengthMode",
+    "PacketLengthSkewFromMedian",
+    "PacketLengthSkewFromMode",
+    "PacketLengthCoefficientofVariation",
+    "PacketTimeVariance",
+    "PacketTimeStandardDeviation",
+    "PacketTimeMean",
+    "PacketTimeMedian",
+    "PacketTimeMode",
+    "PacketTimeSkewFromMedian",
+    "PacketTimeSkewFromMode",
+    "PacketTimeCoefficientofVariation",
+    "ResponseTimeTimeVariance",
+    "ResponseTimeTimeStandardDeviation",
+    "ResponseTimeTimeMean",
+    "ResponseTimeTimeMedian",
+    "ResponseTimeTimeMode",
+    "ResponseTimeTimeSkewFromMedian",
+    "ResponseTimeTimeSkewFromMode",
+    "ResponseTimeTimeCoefficientofVariation"
+   ],
+   "mean": {
+    "acc": 0.9996,
+    "P": 0.9988,
+    "R": 0.9988,
+    "F": 0.9988
+   },
+   "std": {
+    "acc": 0.0004,
+    "P": 0.0017,
+    "R": 0.0013,
+    "F": 0.0012
+   }
+  }
+ }
+}

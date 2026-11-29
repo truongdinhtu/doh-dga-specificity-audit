@@ -1,0 +1,11 @@
+{
+ "port53_query_names": [
+  "dns.google"
+ ],
+ "port53_non_bootstrap": [],
+ "audit_quic_to_resolver": 6,
+ "audit_quic_other_dst": [
+  "8.8.8.8"
+ ],
+ "good": false
+}

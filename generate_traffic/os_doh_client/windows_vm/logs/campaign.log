@@ -1,0 +1,156 @@
+=== 2026-11-16 08:36:45 start cloudflare (have 0)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 74, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_083654] started win_cloudflare_20261116_083654 seed=1115972224
+{"session_id": "win_cloudflare_20261116_083654", "generator_rc": 0, "resolver_tcp_packets": 80872, "resolver_quic_packets": 0, "port53_packets_in_capture": 16, "audit_bridge_port53": 4, "audit_bridge_quic": 30}
+=== 2026-11-16 10:09:42 exit 0
+=== 2026-11-16 10:19:42 start google (have 0)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 121, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_101951] started win_google_20261116_101951 seed=1115990521
+{"session_id": "win_google_20261116_101951", "generator_rc": 0, "resolver_tcp_packets": 132944, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 11:52:40 exit 0
+STOP file found
+=== 2026-11-16 12:02:56 handover: campaign restarted with refined leak check (next: quad9)
+=== 2026-11-16 12:02:58 start quad9 (have 0)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 63, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_120306] started win_quad9_20261116_120306 seed=1116008876
+{"session_id": "win_quad9_20261116_120306", "generator_rc": 0, "resolver_tcp_packets": 65132, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 13:34:53 exit 0
+=== 2026-11-16 13:44:54 start cloudflare (have 1)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 61, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_134503] started win_cloudflare_20261116_134503 seed=1116023073
+{"session_id": "win_cloudflare_20261116_134503", "generator_rc": 0, "resolver_tcp_packets": 80424, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 15:17:53 exit 0
+=== 2026-11-16 15:27:55 start google (have 1)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 121, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_152808] started win_google_20261116_152808 seed=1116041378
+{"session_id": "win_google_20261116_152808", "generator_rc": 0, "resolver_tcp_packets": 137320, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 17:01:01 exit 0
+=== 2026-11-16 17:11:03 start quad9 (have 1)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 61, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_171114] started win_quad9_20261116_171114 seed=1116059684
+{"session_id": "win_quad9_20261116_171114", "generator_rc": 0, "resolver_tcp_packets": 65016, "resolver_quic_packets": 0, "port53_packets_in_capture": 32, "audit_bridge_port53": 8, "audit_bridge_quic": 52}
+=== 2026-11-16 18:44:05 exit 0
+=== 2026-11-16 18:54:06 start cloudflare (have 2)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 62, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_185417] started win_cloudflare_20261116_185417 seed=1116073987
+{"session_id": "win_cloudflare_20261116_185417", "generator_rc": 0, "resolver_tcp_packets": 80704, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 20:27:14 exit 0
+=== 2026-11-16 20:37:16 start google (have 2)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 120, "tcp_other_resolvers": 0, "quic": 2, "port53": 0, "dot853": 0}
+ABORT precheck
+=== 2026-11-16 20:37:45 exit 2
+=== 2026-11-16 20:42:45 start google (have 2)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 120, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_204256] started win_google_20261116_204256 seed=1116092826
+{"session_id": "win_google_20261116_204256", "generator_rc": 0, "resolver_tcp_packets": 134496, "resolver_quic_packets": 24, "port53_packets_in_capture": 32, "audit_bridge_port53": 8, "audit_bridge_quic": 6}
+=== 2026-11-16 22:15:50 exit 0
+=== 2026-11-16 22:25:52 start quad9 (have 2)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 60, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261116_222606] started win_quad9_20261116_222606 seed=1116111176
+{"session_id": "win_quad9_20261116_222606", "generator_rc": 0, "resolver_tcp_packets": 63764, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-16 23:58:58 exit 0
+=== 2026-11-17 00:09:00 start cloudflare (have 3)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 62, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_000918] started win_cloudflare_20261117_000918 seed=1116889488
+{"session_id": "win_cloudflare_20261117_000918", "generator_rc": 0, "resolver_tcp_packets": 79980, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-17 01:42:09 exit 0
+=== 2026-11-17 01:52:10 start google (have 2)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 111, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_015220] started win_google_20261117_015220 seed=1116903790
+{"session_id": "win_google_20261117_015220", "generator_rc": 0, "resolver_tcp_packets": 136800, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-17 03:25:09 exit 0
+=== 2026-11-17 03:35:12 start quad9 (have 3)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 59, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_033521] started win_quad9_20261117_033521 seed=1116922091
+{"session_id": "win_quad9_20261117_033521", "generator_rc": 0, "resolver_tcp_packets": 65216, "resolver_quic_packets": 0, "port53_packets_in_capture": 16, "audit_bridge_port53": 4, "audit_bridge_quic": 0}
+=== 2026-11-17 05:08:09 exit 0
+=== 2026-11-17 05:18:10 start cloudflare (have 4)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 67, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_051819] started win_cloudflare_20261117_051819 seed=1116940389
+{"session_id": "win_cloudflare_20261117_051819", "generator_rc": 0, "resolver_tcp_packets": 81760, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-17 06:51:25 exit 0
+STOP file found
+=== 2026-11-17 07:01:29 handover: campaign restarted with refined leak check v3 (next: google)
+=== 2026-11-17 07:01:34 start google (have 4)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 119, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_070147] started win_google_20261117_070147 seed=1116958717
+{"session_id": "win_google_20261117_070147", "generator_rc": 0, "resolver_tcp_packets": 137960, "resolver_quic_packets": 0, "port53_packets_in_capture": 16, "audit_bridge_port53": 4, "audit_bridge_quic": 66}
+=== 2026-11-17 08:34:41 exit 0
+=== 2026-11-17 08:44:44 start quad9 (have 4)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 57, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_084455] started win_quad9_20261117_084455 seed=1116973025
+{"session_id": "win_quad9_20261117_084455", "generator_rc": 0, "resolver_tcp_packets": 65276, "resolver_quic_packets": 0, "port53_packets_in_capture": 16, "audit_bridge_port53": 4, "audit_bridge_quic": 0}
+=== 2026-11-17 10:17:44 exit 0
+=== 2026-11-17 10:27:46 start cloudflare (have 5)
+dns=1.1.1.1
+dns6=
+doh=https://cloudflare-dns.com/dns-query flags=17
+precheck {"tcp_resolver": 61, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_102756] started win_cloudflare_20261117_102756 seed=1116991326
+{"session_id": "win_cloudflare_20261117_102756", "generator_rc": 0, "resolver_tcp_packets": 81320, "resolver_quic_packets": 0, "port53_packets_in_capture": 16, "audit_bridge_port53": 4, "audit_bridge_quic": 21}
+=== 2026-11-17 12:00:44 exit 0
+=== 2026-11-17 12:10:47 start google (have 5)
+dns=8.8.8.8
+dns6=
+doh=https://dns.google/dns-query flags=17
+precheck {"tcp_resolver": 102, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_121103] started win_google_20261117_121103 seed=1117009673
+{"session_id": "win_google_20261117_121103", "generator_rc": 0, "resolver_tcp_packets": 138652, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-17 13:43:54 exit 0
+=== 2026-11-17 13:53:58 start quad9 (have 5)
+dns=9.9.9.9
+dns6=
+doh=https://dns.quad9.net/dns-query flags=17
+precheck {"tcp_resolver": 61, "tcp_other_resolvers": 0, "quic": 0, "port53": 0, "dot853": 0}
+[20261117_135412] started win_quad9_20261117_135412 seed=1117023982
+{"session_id": "win_quad9_20261117_135412", "generator_rc": 0, "resolver_tcp_packets": 64284, "resolver_quic_packets": 0, "port53_packets_in_capture": 0, "audit_bridge_port53": 0, "audit_bridge_quic": 0}
+=== 2026-11-17 15:27:02 exit 0
+campaign complete {'cloudflare': 6, 'google': 6, 'quad9': 6}

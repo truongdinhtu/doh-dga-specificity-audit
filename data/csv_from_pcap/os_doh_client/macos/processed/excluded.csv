@@ -1,0 +1,2 @@
+session,reason,quic_pkts,tcp_pkts
+macos_cloudflare_20261114_184730,DoH over QUIC (HTTP/3),14327,504

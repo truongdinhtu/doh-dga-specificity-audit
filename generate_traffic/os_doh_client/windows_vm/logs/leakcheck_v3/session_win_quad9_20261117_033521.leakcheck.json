@@ -1,0 +1,13 @@
+{
+ "criterion": "v3: generator-name leak; QUIC to resolver <= 1% of resolver TCP (as macOS)",
+ "port53_query_names": [
+  "edge.microsoft.com"
+ ],
+ "port53_non_bootstrap": [
+  "edge.microsoft.com"
+ ],
+ "port53_generator_names": [],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [],
+ "good": true
+}

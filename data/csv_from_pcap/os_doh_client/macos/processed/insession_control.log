@@ -1,0 +1,5 @@
+F6         LightGBM LOSO AUC = 0.795  (n=545, sessions=19)
+F6         LogReg   LOSO AUC = 0.552  (n=545, sessions=19)
+F6+counts  LightGBM LOSO AUC = 0.809  (n=545, sessions=19)
+F6+counts  LogReg   LOSO AUC = 0.544  (n=545, sessions=19)
+permutation null (F6+counts, LightGBM, 30 perms): mean 0.504, 95th pct 0.546

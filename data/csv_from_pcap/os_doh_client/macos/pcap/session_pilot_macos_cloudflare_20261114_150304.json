@@ -1,0 +1,24 @@
+{
+ "session_id": "pilot_macos_cloudflare_20261114_150304",
+ "resolver": "cloudflare",
+ "resolver_ip": "1.1.1.1",
+ "seed": 1114038874,
+ "pilot": true,
+ "generator_rc": 0,
+ "started_utc": "2026-11-14T08:03:16.535580+00:00",
+ "finished_utc": "2026-11-14T08:10:58.625177+00:00",
+ "host": "Tiger-Mac.local",
+ "os": "27.0",
+ "os_build": "26A428",
+ "iface": "en0",
+ "pcap": "pilot_macos_cloudflare_20261114_150304.pcapng",
+ "pcap_sha256": "67573f73c1cc366f7c3834d180bda97b87d02ef530958749a03acd8d5fc49a5b",
+ "blocks_json": "pilot_macos_cloudflare_20261114_150304_gen/blocks_20261114_150948.json",
+ "port53_packets_in_capture": 0,
+ "resolver_tcp_packets": 1737,
+ "precheck_hits": {
+  "1.1.1.1": 146,
+  "8.8.8.8": 0,
+  "9.9.9.9": 0
+ }
+}

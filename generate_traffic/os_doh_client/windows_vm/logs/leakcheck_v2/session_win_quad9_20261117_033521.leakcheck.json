@@ -1,0 +1,11 @@
+{
+ "port53_query_names": [
+  "edge.microsoft.com"
+ ],
+ "port53_non_bootstrap": [
+  "edge.microsoft.com"
+ ],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [],
+ "good": false
+}

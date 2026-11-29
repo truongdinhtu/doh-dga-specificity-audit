@@ -1,0 +1,15 @@
+{
+ "criterion": "v4: leak = a name looked up by THIS session generator, sent in plaintext; QUIC to resolver <= 1% of resolver TCP (as macOS)",
+ "port53_query_names": [
+  "chrome.cloudflare-dns.com"
+ ],
+ "port53_non_bootstrap": [],
+ "port53_generator_names": [],
+ "port53_session_generator_names": [],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [
+  "150.171.22.17",
+  "162.159.61.3"
+ ],
+ "good": true
+}

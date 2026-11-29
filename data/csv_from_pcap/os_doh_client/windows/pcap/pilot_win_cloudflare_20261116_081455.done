@@ -1,0 +1,12 @@
+{
+    "blocks_json":  "pilot_win_cloudflare_20261116_081455_gen/blocks_20261116_082338.json",
+    "seed":  1115970025,
+    "resolver_ip":  "1.1.1.1",
+    "finished_utc":  "2026-11-16T01:24:50.4535177Z",
+    "started_utc":  "2026-11-16T01:16:05.1507411Z",
+    "session_id":  "pilot_win_cloudflare_20261116_081455",
+    "os_build":  "26200",
+    "host":  "WIN-3OGLPBHB9VO",
+    "resolver":  "cloudflare",
+    "generator_rc":  0
+}

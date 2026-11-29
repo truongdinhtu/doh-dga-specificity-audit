@@ -1,0 +1,9 @@
+{
+ "criterion": "v2: generator-name leak",
+ "port53_query_names": [],
+ "port53_non_bootstrap": [],
+ "port53_generator_names": [],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [],
+ "good": true
+}

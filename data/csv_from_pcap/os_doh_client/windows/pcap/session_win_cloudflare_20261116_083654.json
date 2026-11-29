@@ -1,0 +1,32 @@
+{
+ "blocks_json": "win_cloudflare_20261116_083654_gen/blocks_20261116_100723.json",
+ "seed": 1115972224,
+ "resolver_ip": "1.1.1.1",
+ "finished_utc": "2026-11-16T03:08:38.9167290Z",
+ "started_utc": "2026-11-16T01:37:14.4046516Z",
+ "session_id": "win_cloudflare_20261116_083654",
+ "os_build": "26200",
+ "host": "WIN-3OGLPBHB9VO",
+ "resolver": "cloudflare",
+ "generator_rc": 0,
+ "pilot": false,
+ "precheck": {
+  "tcp_resolver": 74,
+  "tcp_other_resolvers": 0,
+  "quic": 0,
+  "port53": 0,
+  "dot853": 0
+ },
+ "capture": "pktmon (in VM), as original",
+ "pcap": "win_cloudflare_20261116_083654.pcapng",
+ "pcap_sha256": "888e2e9010c187f6752106e59e669477e5bb880fea28bcd3492718f1238ed8b1",
+ "resolver_tcp_packets": 80872,
+ "resolver_quic_packets": 0,
+ "port53_packets_in_capture": 16,
+ "audit_bridge_pcap": "win_cloudflare_20261116_083654_bridge.pcapng",
+ "audit_bridge_sha256": "28debce7d446fa4af902d4c6d7b48281dc0982fa037bec0fc9b4baa7407993bb",
+ "audit_bridge_resolver_tcp": 20218,
+ "audit_bridge_quic": 30,
+ "audit_bridge_port53": 4,
+ "collected_utc": "2026-11-16T03:09:42.130374+00:00"
+}

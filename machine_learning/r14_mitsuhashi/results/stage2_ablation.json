@@ -1,0 +1,41 @@
+{
+ "full": {
+  "n_features": 28,
+  "heldout_acc": 0.9996,
+  "positive_control_sisron_recall": 0.9987,
+  "os_client": {
+   "win_cloudflare_1|benign": 0.0,
+   "win_cloudflare_1|dga": 0.0,
+   "win_google_1|benign": 0.0,
+   "win_google_1|dga": 0.0,
+   "win_quad9_1|benign": 0.0,
+   "win_quad9_1|dga": 0.0
+  }
+ },
+ "no_rt": {
+  "n_features": 20,
+  "heldout_acc": 0.9985,
+  "positive_control_sisron_recall": 0.9987,
+  "os_client": {
+   "win_cloudflare_1|benign": 0.0,
+   "win_cloudflare_1|dga": 0.0,
+   "win_google_1|benign": 0.0,
+   "win_google_1|dga": 0.0,
+   "win_quad9_1|benign": 0.0,
+   "win_quad9_1|dga": 0.0
+  }
+ },
+ "size_only": {
+  "n_features": 10,
+  "heldout_acc": 0.9994,
+  "positive_control_sisron_recall": 1.0,
+  "os_client": {
+   "win_cloudflare_1|benign": 0.0,
+   "win_cloudflare_1|dga": 0.0,
+   "win_google_1|benign": 0.0,
+   "win_google_1|dga": 0.0,
+   "win_quad9_1|benign": 0.0,
+   "win_quad9_1|dga": 0.0
+  }
+ }
+}

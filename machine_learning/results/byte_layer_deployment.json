@@ -1,0 +1,28 @@
+{
+ "model_B_F1": 0.9937,
+ "e=-12": {
+  "sandbox_recall": 0.9917,
+  "browser_FPR": 0.0784,
+  "sandbox_Bpp_ab_mean": 34.6
+ },
+ "e=+0": {
+  "sandbox_recall": 0.9881,
+  "browser_FPR": 0.0017,
+  "sandbox_Bpp_ab_mean": 46.6
+ },
+ "e=+12": {
+  "sandbox_recall": 0.9875,
+  "browser_FPR": 0.016,
+  "sandbox_Bpp_ab_mean": 58.6
+ },
+ "e=+20": {
+  "sandbox_recall": 0.9875,
+  "browser_FPR": 0.0338,
+  "sandbox_Bpp_ab_mean": 66.6
+ },
+ "e=+52": {
+  "sandbox_recall": 0.2253,
+  "browser_FPR": 0.0002,
+  "sandbox_Bpp_ab_mean": 98.6
+ }
+}

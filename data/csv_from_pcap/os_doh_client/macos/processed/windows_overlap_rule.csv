@@ -1,0 +1,4 @@
+session,n_dga,n_benign,n_background,n_contaminated,FPR,n_benign_used,FPR_ci_block,recall,n_dga_used,recall_ci_block
+win_cloudflare_1,14,13,4,1,1.0,10,"[1.0, 1.0]",1.0,9,"[1.0, 1.0]"
+win_google_1,15,13,6,1,1.0,8,"[1.0, 1.0]",1.0,9,"[1.0, 1.0]"
+win_quad9_1,214,234,5,1,0.688,234,"[0.643, 0.738]",0.71,214,"[0.634, 0.785]"

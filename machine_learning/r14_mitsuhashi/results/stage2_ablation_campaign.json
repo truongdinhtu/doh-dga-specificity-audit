@@ -1,0 +1,95 @@
+{
+ "full": {
+  "n_features": 28,
+  "heldout_acc": 0.9996,
+  "sisron_recall": 0.9987,
+  "flagged": {
+   "macos|benign": [
+    0.333,
+    222
+   ],
+   "macos|dga": [
+    0.351,
+    228
+   ],
+   "windows_new|benign": [
+    0.022,
+    316
+   ],
+   "windows_new|dga": [
+    0.012,
+    324
+   ],
+   "windows_original|benign": [
+    0.0,
+    272
+   ],
+   "windows_original|dga": [
+    0.0,
+    252
+   ]
+  }
+ },
+ "no_rt": {
+  "n_features": 20,
+  "heldout_acc": 0.9985,
+  "sisron_recall": 0.9987,
+  "flagged": {
+   "macos|benign": [
+    0.0,
+    222
+   ],
+   "macos|dga": [
+    0.0,
+    228
+   ],
+   "windows_new|benign": [
+    0.0,
+    316
+   ],
+   "windows_new|dga": [
+    0.0,
+    324
+   ],
+   "windows_original|benign": [
+    0.0,
+    272
+   ],
+   "windows_original|dga": [
+    0.0,
+    252
+   ]
+  }
+ },
+ "size_only": {
+  "n_features": 10,
+  "heldout_acc": 0.9994,
+  "sisron_recall": 1.0,
+  "flagged": {
+   "macos|benign": [
+    0.018,
+    222
+   ],
+   "macos|dga": [
+    0.004,
+    228
+   ],
+   "windows_new|benign": [
+    0.032,
+    316
+   ],
+   "windows_new|dga": [
+    0.0,
+    324
+   ],
+   "windows_original|benign": [
+    0.0,
+    272
+   ],
+   "windows_original|dga": [
+    0.0,
+    252
+   ]
+  }
+ }
+}

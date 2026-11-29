@@ -1,0 +1,31 @@
+{
+ "session_id": "macos_google_20261115_043532",
+ "resolver": "google",
+ "resolver_ip": "8.8.8.8",
+ "seed": 1114932102,
+ "pilot": false,
+ "generator_rc": 0,
+ "started_utc": "2026-11-14T21:35:45.526146+00:00",
+ "finished_utc": "2026-11-14T23:07:05.483450+00:00",
+ "host": "Tiger-Mac.local",
+ "os": "27.0",
+ "os_build": "26A428",
+ "iface": "en0",
+ "pcap": "macos_google_20261115_043532.pcapng",
+ "pcap_sha256": "6649827fc942845286da1c376f12be81f685383bc56f5887abe17964a4499cdc",
+ "blocks_json": "macos_google_20261115_043532_gen/blocks_20261115_060555.json",
+ "port53_packets_in_capture": 68,
+ "resolver_tcp_packets": 29429,
+ "resolver_quic_packets": 0,
+ "precheck_hits": {
+  "1.1.1.1": 0,
+  "8.8.8.8": 148,
+  "9.9.9.9": 0
+ },
+ "precheck_quic": {
+  "1.1.1.1": 0,
+  "8.8.8.8": 0,
+  "9.9.9.9": 0
+ },
+ "precheck_transport": "tcp"
+}

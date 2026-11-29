@@ -1,0 +1,505 @@
+{
+ "model": "CatBoost depth=14 l2_leaf_reg=1, trained on full published l2-total-malware.csv",
+ "sessions": {
+  "win_cloudflare_1": {
+   "os": "windows",
+   "resolver": "cloudflare",
+   "n_flows": 38,
+   "n_label_pure": 38,
+   "n_in_gaps": 7,
+   "flagged_benign_FPR": 0.0,
+   "flagged_benign_FPR_n": 19,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.0
+   ],
+   "flagged_dga_recall": 0.0,
+   "flagged_dga_recall_n": 19,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.0
+   ]
+  },
+  "win_google_1": {
+   "os": "windows",
+   "resolver": "google",
+   "n_flows": 42,
+   "n_label_pure": 42,
+   "n_in_gaps": 13,
+   "flagged_benign_FPR": 0.0,
+   "flagged_benign_FPR_n": 21,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.0
+   ],
+   "flagged_dga_recall": 0.0,
+   "flagged_dga_recall_n": 21,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.0
+   ]
+  },
+  "win_quad9_1": {
+   "os": "windows",
+   "resolver": "quad9",
+   "n_flows": 447,
+   "n_label_pure": 446,
+   "n_in_gaps": 11,
+   "flagged_benign_FPR": 0.0,
+   "flagged_benign_FPR_n": 233,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.0
+   ],
+   "flagged_dga_recall": 0.0,
+   "flagged_dga_recall_n": 213,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.0
+   ]
+  },
+  "macos_cloudflare_20261114_152337": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 21,
+   "n_label_pure": 21,
+   "n_in_gaps": 23,
+   "flagged_benign_FPR": 0.5833,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.3077,
+    0.8889
+   ],
+   "flagged_dga_recall": 0.1111,
+   "flagged_dga_recall_n": 9,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.375
+   ]
+  },
+  "macos_cloudflare_20261114_170532": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 24,
+   "n_label_pure": 24,
+   "n_in_gaps": 22,
+   "flagged_benign_FPR": 0.6667,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.3636,
+    0.9231
+   ],
+   "flagged_dga_recall": 0.4167,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.1667,
+    0.7
+   ]
+  },
+  "macos_cloudflare_20261115_195033": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 23,
+   "n_label_pure": 23,
+   "n_in_gaps": 23,
+   "flagged_benign_FPR": 0.25,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0769,
+    0.4286
+   ],
+   "flagged_dga_recall": 0.5455,
+   "flagged_dga_recall_n": 11,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.2857,
+    0.875
+   ]
+  },
+  "macos_cloudflare_20261115_213209": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 20,
+   "n_label_pure": 20,
+   "n_in_gaps": 25,
+   "flagged_benign_FPR": 0.3333,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.1,
+    0.5385
+   ],
+   "flagged_dga_recall": 0.375,
+   "flagged_dga_recall_n": 8,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.125,
+    0.75
+   ]
+  },
+  "macos_cloudflare_20261115_231347": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 25,
+   "n_label_pure": 25,
+   "n_in_gaps": 20,
+   "flagged_benign_FPR": 0.3846,
+   "flagged_benign_FPR_n": 13,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.2,
+    0.4667
+   ],
+   "flagged_dga_recall": 0.4167,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.1108,
+    0.7273
+   ]
+  },
+  "macos_cloudflare_20261116_005521": {
+   "os": "macos",
+   "resolver": "cloudflare",
+   "n_flows": 25,
+   "n_label_pure": 25,
+   "n_in_gaps": 24,
+   "flagged_benign_FPR": 0.3846,
+   "flagged_benign_FPR_n": 13,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.1818,
+    0.5455
+   ],
+   "flagged_dga_recall": 0.5833,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.4286,
+    0.7778
+   ]
+  },
+  "macos_google_20261114_214916": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 23,
+   "n_label_pure": 23,
+   "n_in_gaps": 25,
+   "flagged_benign_FPR": 0.1818,
+   "flagged_benign_FPR_n": 11,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.5
+   ],
+   "flagged_dga_recall": 0.25,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0833,
+    0.385
+   ]
+  },
+  "macos_google_20261114_233047": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 29,
+   "n_label_pure": 29,
+   "n_in_gaps": 18,
+   "flagged_benign_FPR": 0.1429,
+   "flagged_benign_FPR_n": 14,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.3077
+   ],
+   "flagged_dga_recall": 0.2,
+   "flagged_dga_recall_n": 15,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.375
+   ]
+  },
+  "macos_google_20261115_011222": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 25,
+   "n_label_pure": 25,
+   "n_in_gaps": 22,
+   "flagged_benign_FPR": 0.1667,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.3333
+   ],
+   "flagged_dga_recall": 0.3846,
+   "flagged_dga_recall_n": 13,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.1875,
+    0.6667
+   ]
+  },
+  "macos_google_20261115_025356": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 28,
+   "n_label_pure": 28,
+   "n_in_gaps": 22,
+   "flagged_benign_FPR": 0.25,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0832,
+    0.4
+   ],
+   "flagged_dga_recall": 0.125,
+   "flagged_dga_recall_n": 16,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.2857
+   ]
+  },
+  "macos_google_20261115_043532": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 22,
+   "n_label_pure": 22,
+   "n_in_gaps": 27,
+   "flagged_benign_FPR": 0.4,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.1111,
+    0.7
+   ],
+   "flagged_dga_recall": 0.0833,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.0,
+    0.2308
+   ]
+  },
+  "macos_google_20261115_061707": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 24,
+   "n_label_pure": 24,
+   "n_in_gaps": 22,
+   "flagged_benign_FPR": 0.25,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0667,
+    0.5455
+   ],
+   "flagged_dga_recall": 0.4167,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.1667,
+    0.7
+   ]
+  },
+  "macos_google_20261115_075842": {
+   "os": "macos",
+   "resolver": "google",
+   "n_flows": 26,
+   "n_label_pure": 26,
+   "n_in_gaps": 24,
+   "flagged_benign_FPR": 0.1667,
+   "flagged_benign_FPR_n": 12,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.0,
+    0.4545
+   ],
+   "flagged_dga_recall": 0.4286,
+   "flagged_dga_recall_n": 14,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.2667,
+    0.5833
+   ]
+  },
+  "macos_quad9_20261115_094015": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 22,
+   "n_label_pure": 22,
+   "n_in_gaps": 26,
+   "flagged_benign_FPR": 0.5,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.2,
+    0.8019
+   ],
+   "flagged_dga_recall": 0.4167,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.1818,
+    0.6364
+   ]
+  },
+  "macos_quad9_20261115_112151": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 23,
+   "n_label_pure": 23,
+   "n_in_gaps": 27,
+   "flagged_benign_FPR": 0.7,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.3636,
+    1.0
+   ],
+   "flagged_dga_recall": 0.6923,
+   "flagged_dga_recall_n": 13,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.5,
+    0.9091
+   ]
+  },
+  "macos_quad9_20261115_130324": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 22,
+   "n_label_pure": 22,
+   "n_in_gaps": 27,
+   "flagged_benign_FPR": 0.6,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.2727,
+    0.9167
+   ],
+   "flagged_dga_recall": 0.8333,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.6667,
+    1.0
+   ]
+  },
+  "macos_quad9_20261115_144457": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 22,
+   "n_label_pure": 22,
+   "n_in_gaps": 30,
+   "flagged_benign_FPR": 0.6,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.3636,
+    0.875
+   ],
+   "flagged_dga_recall": 0.5,
+   "flagged_dga_recall_n": 12,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.3333,
+    0.6667
+   ]
+  },
+  "macos_quad9_20261115_162631": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 26,
+   "n_label_pure": 26,
+   "n_in_gaps": 26,
+   "flagged_benign_FPR": 0.7333,
+   "flagged_benign_FPR_n": 15,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.625,
+    0.9
+   ],
+   "flagged_dga_recall": 0.7273,
+   "flagged_dga_recall_n": 11,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.5333,
+    0.9167
+   ]
+  },
+  "macos_quad9_20261115_180804": {
+   "os": "macos",
+   "resolver": "quad9",
+   "n_flows": 20,
+   "n_label_pure": 20,
+   "n_in_gaps": 30,
+   "flagged_benign_FPR": 0.8,
+   "flagged_benign_FPR_n": 10,
+   "flagged_benign_FPR_blocks": 8,
+   "flagged_benign_FPR_ci95_block": [
+    0.5,
+    1.0
+   ],
+   "flagged_dga_recall": 0.6,
+   "flagged_dga_recall_n": 10,
+   "flagged_dga_recall_blocks": 8,
+   "flagged_dga_recall_ci95_block": [
+    0.375,
+    0.875
+   ]
+  }
+ },
+ "macos_benign_session_level": {
+  "n_sessions": 19,
+  "per_session_FPR": {
+   "macos_cloudflare_20261114_152337": 0.5833,
+   "macos_cloudflare_20261114_170532": 0.6667,
+   "macos_cloudflare_20261115_195033": 0.25,
+   "macos_cloudflare_20261115_213209": 0.3333,
+   "macos_cloudflare_20261115_231347": 0.3846,
+   "macos_cloudflare_20261116_005521": 0.3846,
+   "macos_google_20261114_214916": 0.1818,
+   "macos_google_20261114_233047": 0.1429,
+   "macos_google_20261115_011222": 0.1667,
+   "macos_google_20261115_025356": 0.25,
+   "macos_google_20261115_043532": 0.4,
+   "macos_google_20261115_061707": 0.25,
+   "macos_google_20261115_075842": 0.1667,
+   "macos_quad9_20261115_094015": 0.5,
+   "macos_quad9_20261115_112151": 0.7,
+   "macos_quad9_20261115_130324": 0.6,
+   "macos_quad9_20261115_144457": 0.6,
+   "macos_quad9_20261115_162631": 0.7333,
+   "macos_quad9_20261115_180804": 0.8
+  },
+  "mean_of_sessions": 0.426,
+  "min": 0.1429,
+  "max": 0.8
+ },
+ "windows_benign_session_level": {
+  "n_sessions": 3,
+  "per_session_FPR": {
+   "win_cloudflare_1": 0.0,
+   "win_google_1": 0.0,
+   "win_quad9_1": 0.0
+  },
+  "mean_of_sessions": 0.0,
+  "min": 0.0,
+  "max": 0.0
+ }
+}

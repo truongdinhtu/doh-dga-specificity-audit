@@ -1,0 +1,32 @@
+{
+ "blocks_json": "win_google_20261117_121103_gen/blocks_20261117_134138.json",
+ "seed": 1117009673,
+ "resolver_ip": "8.8.8.8",
+ "finished_utc": "2026-11-17T06:42:55.3805350Z",
+ "started_utc": "2026-11-17T05:11:23.9942127Z",
+ "session_id": "win_google_20261117_121103",
+ "os_build": "26200",
+ "host": "WIN-3OGLPBHB9VO",
+ "resolver": "google",
+ "generator_rc": 0,
+ "pilot": false,
+ "precheck": {
+  "tcp_resolver": 102,
+  "tcp_other_resolvers": 0,
+  "quic": 0,
+  "port53": 0,
+  "dot853": 0
+ },
+ "capture": "pktmon (in VM), as original",
+ "pcap": "win_google_20261117_121103.pcapng",
+ "pcap_sha256": "d8423df18e28eddd20492ab42cc5790d24a838038a24938be73660e9fa6cfe4f",
+ "resolver_tcp_packets": 138652,
+ "resolver_quic_packets": 0,
+ "port53_packets_in_capture": 0,
+ "audit_bridge_pcap": "win_google_20261117_121103_bridge.pcapng",
+ "audit_bridge_sha256": "40bf4aa954530e4c72c16cda699dfb6c2930d2f590bfdc2239e009d346376f63",
+ "audit_bridge_resolver_tcp": 34663,
+ "audit_bridge_quic": 0,
+ "audit_bridge_port53": 0,
+ "collected_utc": "2026-11-17T06:43:53.992874+00:00"
+}

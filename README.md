@@ -25,6 +25,46 @@ except where "Not included" below says otherwise.
 | `REPRODUCTION_LOG.md`, `reproduction_logs/` | Clean re-run of the central results from a fresh environment: commands, timings, stdout, comparison outcome |
 | `MANIFEST.sha256` | SHA-256 of every file |
 
+## Revision (November 2026, resubmission of Access-2026-48192)
+
+This release adds everything behind the new material of the revised manuscript. Table and
+section numbers in this section follow the revised manuscript; the tables further down keep
+the numbering of the first submission.
+
+| Revised manuscript item | Script(s) in `machine_learning/` | Data / output |
+|---|---|---|
+| Probe 5 replicated (Sec. V-D8, VI-C8, Table 14, Figs. 2–3): 18 Windows and 19 macOS sessions | `process_windows_sessions.py`, `process_macos_sessions.py`, `windows_campaign_summary.py`, `macos_campaign_summary.py`, `modelB_on_macos_sessions.py`, `modelB_windows_overlap_rule.py`, `ieee_access_figs_probe5_replicated.py` | `data/csv_from_pcap/os_doh_client/windows/`, `.../macos/` (`processed/per_session.csv`, `summary.csv`, `campaign_summary.csv`, per-session flow tables) |
+| Within-client positive controls (Table 15) | `windows_insession_control.py`, `macos_insession_control.py` | `.../windows/processed/insession_control.log`, `.../macos/processed/insession_control.log` |
+| pktmon de-duplication of the Windows captures (Sec. V-D8) | `windows_dedup_check.py` | `.../os_doh_client/windows_dedup_check.csv`, `pcap_dedup/`, `tranalyzer_dedup/` |
+| Independently published detector, Mitsuhashi et al. stage 2 (Sec. VI-C9, Tables 14 and 16) | `r14_mitsuhashi/stage2_reproduce.py`, `stage2_on_os_client.py`, `stage2_ablation.py`, `stage2_ablation_campaign.py` | `machine_learning/r14_mitsuhashi/results/` |
+| DoHlyzer feature extraction for that detector | patch and container | `data/external_mitsuhashi/dohlyzer_patch.diff`, `container/Containerfile`, `dohlyzer_out/`, `validate/sisron_ours.csv` (validation on the authors' Sisron capture) |
+| Probe 3 per-tool session intervals (Table 13) | `probe3_session_ci.py` | `results/probe3_session_ci.json` |
+| Extraction comparison, row A per family and macro (Table 17, Fig. 6) | `pipeline_rowA_macro.py`, `ieee_access_fig_pipeline.py` | `results/pipeline_rowA.json`, `paper/Figures/fig_pipeline.pdf` |
+| Deployment under residual header errors (Sec. VII-D, Table 22) | `byte_layer_deployment.py` | `results/byte_layer_deployment.json` |
+
+Traffic generation for the replicated sessions is in `generate_traffic/os_doh_client/`:
+`run_session_macos.py`, `campaign_loop.py`, the DoH configuration profiles (`profiles/`) and
+the packet-filter rule that blocks DoH over QUIC (`pf/`, see `README_QUIC.md`) for macOS, and
+`windows_vm/` (session runner, resolver switch, pre-check) for Windows. `logs/sessions.log`
+records every macOS session run.
+
+Captures released and not released:
+
+* Windows: every replicated session capture with its session metadata and leak check
+  (`windows/pcap/`, including the pilot session), the independent host-side captures
+  (`windows/audit_bridge/`), and the three original September captures as recorded
+  (`pcap/`) and de-duplicated (`pcap_dedup/`).
+* macOS: the captures were taken on a personal machine and are **not** included. Their
+  SHA-256 hashes are in `data/csv_from_pcap/os_doh_client/macos/macos_capture_hashes.sha256`;
+  block schedules, session metadata, Tranalyzer2 output and flow tables are included. The
+  captures are available from the author for verification against these hashes.
+* Mitsuhashi et al. flow data and captures: obtained from the authors' public release;
+  `data/external_mitsuhashi/download/SHA256SUMS` lists the files used. The DoHlyzer source is
+  not redistributed; `dohlyzer_patch.diff` applies to the upstream repository.
+
+`verify_manuscript_numbers.py` checks the numbers carried over from the first submission;
+the new numbers are produced by the scripts above.
+
 ## Not included, and why
 
 * Captures of the other 96 DGA training sessions, the 32 benign CLI sessions and the 28 browser sessions: not retained. Their extracted flows are in `s2_mdoh.csv`.
@@ -62,7 +102,7 @@ Scripts read `ROOT` from a constant near the top; set it to the artifact root.
 | Fig. 5 | `ieee_access_fig_factorial_final.py` | `paper/Figures/fig_factorial.pdf` |
 | Fig. 6 | `ieee_access_fig_pipeline.py` | `paper/Figures/fig_pipeline.pdf` |
 | Fig. 7 (Appendix) | `ieee_access_fig_sensitivity.py` | `paper/Figures/fig_evasion.pdf` |
-| Figs. 3–4 with Probe 5 sources | `ieee_access_figs_probe5.py` | `fig_confound.pdf`, `fig_feature_dist.pdf` |
+| Figs. 3–4 with Probe 5 sources (first submission; the revised figures come from `ieee_access_figs_probe5_replicated.py`) | `ieee_access_figs_probe5.py` | `fig_confound.pdf`, `fig_feature_dist.pdf` |
 
 Operating threshold: every binary decision uses the classifier's default 0.5
 (`model.predict`); no threshold is tuned anywhere.

@@ -1,0 +1,17 @@
+{
+ "criterion": "v2: generator-name leak",
+ "port53_query_names": [
+  "edge.microsoft.com",
+  "www.bing.com"
+ ],
+ "port53_non_bootstrap": [
+  "edge.microsoft.com",
+  "www.bing.com"
+ ],
+ "port53_generator_names": [],
+ "audit_quic_to_resolver": 0,
+ "audit_quic_other_dst": [
+  "23.215.7.18"
+ ],
+ "good": true
+}

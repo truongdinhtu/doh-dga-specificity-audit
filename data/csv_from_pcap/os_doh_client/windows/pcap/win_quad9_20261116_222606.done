@@ -1,0 +1,12 @@
+{
+    "blocks_json":  "win_quad9_20261116_222606_gen/blocks_20261116_235637.json",
+    "seed":  1116111176,
+    "resolver_ip":  "9.9.9.9",
+    "finished_utc":  "2026-11-16T16:57:54.5928941Z",
+    "started_utc":  "2026-11-16T15:26:27.1672022Z",
+    "session_id":  "win_quad9_20261116_222606",
+    "os_build":  "26200",
+    "host":  "WIN-3OGLPBHB9VO",
+    "resolver":  "quad9",
+    "generator_rc":  0
+}

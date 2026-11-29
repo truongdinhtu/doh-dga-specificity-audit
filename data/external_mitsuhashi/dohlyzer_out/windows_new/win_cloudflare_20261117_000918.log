@@ -1,0 +1,57 @@
+Packet count: 950
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 2172
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 3453
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 4700
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 5941
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Packet count: 6977
+Garbage Collection Began. Flows = 5
+Garbage Collection Finished. Flows = 1
+Packet count: 8115
+Garbage Collection Began. Flows = 4
+Garbage Collection Finished. Flows = 0
+Packet count: 9707
+Garbage Collection Began. Flows = 6
+Garbage Collection Finished. Flows = 0
+Packet count: 10000
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 1
+Packet count: 10924
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+Packet count: 12180
+Garbage Collection Began. Flows = 5
+Garbage Collection Finished. Flows = 1
+Packet count: 13378
+Garbage Collection Began. Flows = 4
+Garbage Collection Finished. Flows = 0
+Packet count: 14664
+Garbage Collection Began. Flows = 4
+Garbage Collection Finished. Flows = 0
+Packet count: 15900
+Garbage Collection Began. Flows = 5
+Garbage Collection Finished. Flows = 0
+Packet count: 18434
+Garbage Collection Began. Flows = 6
+Garbage Collection Finished. Flows = 0
+Packet count: 19741
+Garbage Collection Began. Flows = 3
+Garbage Collection Finished. Flows = 0
+Garbage Collection Began. Flows = 1
+Garbage Collection Finished. Flows = 0
+reading from file /pcap/win_cloudflare_20261117_000918_dedup.pcapng, link-type EN10MB (Ethernet), snapshot length 262144
+/opt/dohlyzer/meter/features/packet_length.py:87: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = int(stat.mode(self.get_packet_length())[0])
+/opt/dohlyzer/meter/features/packet_time.py:114: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self._get_packet_times())[0])
+/opt/dohlyzer/meter/features/response_time.py:77: FutureWarning: Unlike other reduction functions (e.g. `skew`, `kurtosis`), the default behavior of `mode` typically preserves the axis it acts along. In SciPy 1.11.0, this behavior will change: the default value of `keepdims` will become False, the `axis` over which the statistic is taken will be eliminated, and the value None will no longer be accepted. Set `keepdims` to True or False to avoid this warning.
+  mode = float(stat.mode(self.get_dif())[0])

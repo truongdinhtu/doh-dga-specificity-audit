@@ -1,0 +1,1148 @@
+=== 2026-11-14 15:23:37 start
+[20261114_152337] resolver=cloudflare (1.1.1.1) iface=en0 seed=1114040907 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_152337.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'benign', 'dga', 'dga', 'benign', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 15:23:50–15:26:21  n=190  rc={'ok': 157, 'gai:8': 33}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 15:29:41–15:32:12  n=181  rc={'gai:8': 170, 'ok': 11}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 15:35:32–15:38:02  n=180  rc={'ok': 151, 'gai:8': 29}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 15:41:22–15:43:52  n=175  rc={'gai:8': 175}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 15:47:12–15:49:43  n=180  rc={'gai:8': 180}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 15:53:03–15:55:34  n=181  rc={'ok': 152, 'gai:8': 29}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 15:58:54–16:01:24  n=181  rc={'ok': 153, 'gai:8': 28}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 16:04:44–16:07:15  n=189  rc={'ok': 162, 'gai:8': 27}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 16:10:35–16:13:05  n=183  rc={'gai:8': 21, 'ok': 162}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 16:16:25–16:18:56  n=181  rc={'gai:8': 169, 'ok': 12}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 16:22:16–16:24:47  n=180  rc={'gai:8': 37, 'ok': 143}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 16:28:07–16:30:37  n=186  rc={'gai:8': 186}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 16:33:57–16:36:28  n=187  rc={'ok': 154, 'gai:8': 33}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 16:39:48–16:42:18  n=182  rc={'gai:8': 176, 'ok': 6}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 16:45:38–16:48:08  n=183  rc={'gai:8': 183}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 16:51:29–16:53:59  n=177  rc={'gai:8': 177}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_152337_gen/blocks_20261114_165359.json
+{"session_id": "macos_cloudflare_20261114_152337", "generator_rc": 0, "port53_packets_in_capture": 64, "resolver_tcp_packets": 21895}
+=== 2026-11-14 16:55:28 exit 0
+=== 2026-11-14 17:05:28 start
+[20261114_170532] resolver=cloudflare (1.1.1.1) iface=en0 seed=1114059102 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_170532.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'benign', 'benign', 'benign', 'dga', 'dga', 'dga', 'benign', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 17:06:08–17:08:38  n=183  rc={'ok': 157, 'gai:8': 26}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 17:11:59–17:14:29  n=174  rc={'gai:8': 162, 'ok': 12}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 17:17:50–17:20:20  n=188  rc={'gai:8': 188}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 17:23:40–17:26:10  n=179  rc={'ok': 148, 'gai:8': 31}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 17:29:30–17:32:00  n=169  rc={'ok': 140, 'gai:8': 29}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 17:35:20–17:37:50  n=182  rc={'gai:8': 174, 'ok': 8}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 17:41:11–17:43:42  n=187  rc={'gai:8': 187}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 17:47:02–17:49:33  n=167  rc={'ok': 133, 'gai:8': 34}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 17:52:53–17:55:23  n=183  rc={'ok': 155, 'gai:8': 28}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 17:58:43–18:01:13  n=183  rc={'ok': 150, 'gai:8': 33}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 18:04:33–18:07:04  n=187  rc={'gai:8': 39, 'ok': 148}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 18:10:24–18:12:55  n=189  rc={'gai:8': 189}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 18:16:15–18:18:46  n=189  rc={'gai:8': 189}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 18:22:06–18:24:37  n=181  rc={'gai:8': 157, 'ok': 24}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 18:27:57–18:30:27  n=177  rc={'gai:8': 29, 'ok': 148}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 18:33:47–18:36:18  n=182  rc={'gai:8': 182}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_170532_gen/blocks_20261114_183618.json
+{"session_id": "macos_cloudflare_20261114_170532", "generator_rc": 0, "port53_packets_in_capture": 68, "resolver_tcp_packets": 17739}
+=== 2026-11-14 18:37:30 exit 0
+=== 2026-11-14 18:47:30 start
+[20261114_184730] resolver=cloudflare (1.1.1.1) iface=en0 seed=1114073300 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_184730.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'dga', 'dga', 'benign', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign']
+block 1/16 label=benign family=None
+  [benign  ] 18:47:42–18:50:12  n=188  rc={'ok': 154, 'gai:8': 34}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 18:53:32–18:56:03  n=172  rc={'gai:8': 163, 'ok': 9}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 18:59:23–19:01:53  n=178  rc={'gai:8': 178}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 19:05:13–19:07:45  n=179  rc={'gai:8': 179}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 19:11:05–19:13:35  n=172  rc={'ok': 147, 'gai:8': 25}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 19:16:55–19:19:25  n=171  rc={'gai:8': 160, 'ok': 11}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 19:22:45–19:25:16  n=189  rc={'gai:8': 189}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 19:28:36–19:31:07  n=191  rc={'gai:8': 32, 'ok': 159}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 19:34:27–19:36:57  n=187  rc={'ok': 158, 'gai:8': 29}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 19:40:17–19:42:47  n=188  rc={'gai:8': 33, 'ok': 155}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 19:46:07–19:48:38  n=191  rc={'gai:8': 191}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 19:51:58–19:54:29  n=185  rc={'gai:8': 185}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 19:57:49–20:00:19  n=187  rc={'gai:8': 186, 'ok': 1}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 20:03:39–20:06:09  n=174  rc={'ok': 145, 'gai:8': 29}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 20:09:29–20:12:00  n=169  rc={'ok': 143, 'gai:8': 26}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 20:15:20–20:17:51  n=169  rc={'ok': 142, 'gai:8': 27}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_184730_gen/blocks_20261114_201751.json
+{"session_id": "macos_cloudflare_20261114_184730", "generator_rc": 0, "port53_packets_in_capture": 66, "resolver_tcp_packets": 504}
+=== 2026-11-14 20:19:03 exit 0
+=== 2026-11-14 20:29:03 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:29:12 exit 2
+=== 2026-11-14 20:34:12 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:34:22 exit 2
+=== 2026-11-14 20:39:22 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:39:31 exit 2
+=== 2026-11-14 20:44:31 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:44:41 exit 2
+=== 2026-11-14 20:49:41 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:49:51 exit 2
+=== 2026-11-14 20:54:51 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 20:55:00 exit 2
+=== 2026-11-14 21:00:00 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 21:00:09 exit 2
+=== 2026-11-14 21:05:09 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 21:05:18 exit 2
+=== 2026-11-14 21:10:19 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 21:10:28 exit 2
+=== 2026-11-14 21:15:28 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 21:15:37 exit 2
+=== 2026-11-14 21:20:37 start
+ABORT precheck: resolver hits={'1.1.1.1': 0, '8.8.8.8': 0, '9.9.9.9': 0} port53=0
+=== 2026-11-14 21:20:47 exit 2
+=== 2026-11-14 21:25:47 start
+ABORT precheck: QUIC (DoH3) to resolver {'1.1.1.1': 84, '8.8.8.8': 0, '9.9.9.9': 0}; block UDP/443 (see README_QUIC.md)
+=== 2026-11-14 21:25:56 exit 2
+=== 2026-11-14 21:30:56 start
+ABORT precheck: QUIC (DoH3) to resolver {'1.1.1.1': 77, '8.8.8.8': 0, '9.9.9.9': 0}; block UDP/443 (see README_QUIC.md)
+=== 2026-11-14 21:31:06 exit 2
+=== 2026-11-14 21:36:06 start
+ABORT precheck: QUIC (DoH3) to resolver {'1.1.1.1': 80, '8.8.8.8': 0, '9.9.9.9': 0}; block UDP/443 (see README_QUIC.md)
+=== 2026-11-14 21:36:15 exit 2
+=== 2026-11-14 21:41:15 start
+precheck transport=quic tcp=0 quic=81
+[20261114_214115] resolver=cloudflare (1.1.1.1) iface=en0 seed=1114102685 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261114_214115.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+=== 2026-11-14 21:43:31 exit -15
+=== 2026-11-14 21:48:31 STOP file found, campaign ended
+=== 2026-11-14 21:49:16 start
+precheck transport=tcp tcp=154 quic=0
+[20261114_214916] resolver=google (8.8.8.8) iface=en0 seed=1114103486 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261114_214916.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'dga', 'benign', 'dga', 'dga', 'benign', 'benign', 'dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'benign', 'dga', 'benign']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 21:49:29–21:51:59  n=183  rc={'gai:8': 183}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 21:55:19–21:57:49  n=190  rc={'gai:8': 174, 'ok': 16}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 22:01:09–22:03:39  n=174  rc={'ok': 139, 'gai:8': 35}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 22:07:00–22:09:30  n=167  rc={'gai:8': 167}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 22:12:50–22:15:21  n=184  rc={'gai:8': 184}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 22:18:41–22:21:12  n=190  rc={'ok': 158, 'gai:8': 32}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 22:24:32–22:27:02  n=182  rc={'ok': 150, 'gai:8': 32}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 22:30:22–22:32:52  n=174  rc={'gai:8': 174}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 22:36:12–22:38:43  n=178  rc={'gai:8': 40, 'ok': 138}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 22:42:03–22:44:33  n=171  rc={'ok': 140, 'gai:8': 31}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 22:47:53–22:50:24  n=171  rc={'gai:8': 171}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 22:53:44–22:56:14  n=168  rc={'gai:8': 168}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 22:59:34–23:02:04  n=181  rc={'ok': 143, 'gai:8': 38}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 23:05:24–23:07:54  n=180  rc={'ok': 156, 'gai:8': 24}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 23:11:14–23:13:44  n=170  rc={'gai:8': 170}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 23:17:05–23:19:35  n=176  rc={'gai:8': 34, 'ok': 142}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261114_214916_gen/blocks_20261114_231935.json
+{"session_id": "macos_google_20261114_214916", "generator_rc": 0, "port53_packets_in_capture": 50, "resolver_tcp_packets": 31385, "resolver_quic_packets": 0}
+=== 2026-11-14 23:20:47 exit 0
+=== 2026-11-14 23:30:47 start
+precheck transport=tcp tcp=157 quic=0
+[20261114_233047] resolver=google (8.8.8.8) iface=en0 seed=1114121617 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261114_233047.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'dga', 'dga', 'benign', 'dga', 'benign', 'benign', 'benign', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 23:31:00–23:33:30  n=186  rc={'gai:8': 186}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 23:36:50–23:39:21  n=169  rc={'ok': 147, 'gai:8': 22}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 23:42:41–23:45:12  n=191  rc={'gai:8': 191}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 23:48:32–23:51:03  n=170  rc={'gai:8': 26, 'ok': 144}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 23:54:23–23:56:53  n=171  rc={'ok': 139, 'gai:8': 32}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 00:00:13–00:02:43  n=159  rc={'gai:8': 144, 'ok': 15}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 00:06:03–00:08:34  n=174  rc={'gai:8': 174}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 00:11:54–00:14:24  n=176  rc={'ok': 157, 'gai:8': 19}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 00:17:44–00:20:14  n=172  rc={'gai:8': 172}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 00:23:35–00:26:05  n=172  rc={'gai:8': 159, 'ok': 13}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 00:29:25–00:31:56  n=178  rc={'ok': 146, 'gai:8': 32}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 00:35:16–00:37:46  n=158  rc={'gai:8': 158}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 00:41:06–00:43:37  n=171  rc={'ok': 142, 'gai:8': 29}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 00:46:57–00:49:28  n=171  rc={'ok': 145, 'gai:8': 26}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 00:52:48–00:55:19  n=167  rc={'ok': 138, 'gai:8': 29}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 00:58:39–01:01:09  n=168  rc={'gai:8': 168}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261114_233047_gen/blocks_20261115_010109.json
+{"session_id": "macos_google_20261114_233047", "generator_rc": 0, "port53_packets_in_capture": 34, "resolver_tcp_packets": 30294, "resolver_quic_packets": 0}
+=== 2026-11-15 01:02:21 exit 0
+=== 2026-11-15 01:12:22 start
+precheck transport=tcp tcp=137 quic=0
+[20261115_011222] resolver=google (8.8.8.8) iface=en0 seed=1114899792 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_011222.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'benign', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'dga', 'dga', 'dga', 'benign', 'benign', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 01:12:35–01:15:05  n=177  rc={'ok': 156, 'gai:8': 21}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 01:18:25–01:20:55  n=166  rc={'ok': 141, 'gai:8': 25}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 01:24:15–01:26:46  n=172  rc={'ok': 141, 'gai:8': 31}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 01:30:06–01:32:37  n=162  rc={'gai:8': 162}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 01:35:57–01:38:27  n=173  rc={'gai:8': 173}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 01:41:47–01:44:18  n=165  rc={'gai:8': 154, 'ok': 11}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 01:47:38–01:50:08  n=169  rc={'ok': 149, 'gai:8': 20}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 01:53:28–01:55:59  n=173  rc={'ok': 139, 'gai:8': 34}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 01:59:19–02:01:49  n=160  rc={'ok': 138, 'gai:8': 22}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 02:05:09–02:07:40  n=166  rc={'gai:8': 148, 'ok': 18}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 02:11:00–02:13:31  n=177  rc={'gai:8': 177}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 02:16:51–02:19:21  n=160  rc={'gai:8': 160}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 02:22:41–02:25:11  n=170  rc={'gai:8': 170}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 02:28:32–02:31:02  n=167  rc={'ok': 142, 'gai:8': 25}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 02:34:22–02:36:53  n=170  rc={'ok': 138, 'gai:8': 32}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 02:40:13–02:42:44  n=166  rc={'gai:8': 166}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_011222_gen/blocks_20261115_024244.json
+{"session_id": "macos_google_20261115_011222", "generator_rc": 0, "port53_packets_in_capture": 66, "resolver_tcp_packets": 29664, "resolver_quic_packets": 0}
+=== 2026-11-15 02:43:55 exit 0
+=== 2026-11-15 02:53:56 start
+precheck transport=tcp tcp=148 quic=0
+[20261115_025356] resolver=google (8.8.8.8) iface=en0 seed=1114913926 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_025356.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'dga', 'benign', 'benign', 'dga', 'benign', 'dga', 'benign', 'dga', 'dga', 'benign']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 02:54:09–02:56:40  n=178  rc={'gai:8': 177, 'ok': 1}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 03:00:00–03:02:30  n=172  rc={'gai:8': 25, 'ok': 147}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 03:05:50–03:08:21  n=172  rc={'ok': 138, 'gai:8': 34}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 03:11:41–03:14:12  n=156  rc={'gai:8': 156}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 03:17:32–03:20:02  n=175  rc={'gai:8': 174, 'ok': 1}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 03:23:22–03:25:52  n=169  rc={'ok': 135, 'gai:8': 34}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 03:29:12–03:31:43  n=171  rc={'gai:8': 171}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 03:35:03–03:37:33  n=170  rc={'ok': 141, 'gai:8': 29}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 03:40:53–03:43:23  n=178  rc={'ok': 143, 'gai:8': 35}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 03:46:44–03:49:14  n=179  rc={'gai:8': 166, 'ok': 13}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 03:52:34–03:55:04  n=170  rc={'ok': 138, 'gai:8': 32}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 03:58:24–04:00:56  n=164  rc={'gai:8': 164}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 04:04:16–04:06:46  n=173  rc={'gai:8': 27, 'ok': 146}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 04:10:06–04:12:37  n=171  rc={'gai:8': 158, 'ok': 13}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 04:15:58–04:18:28  n=170  rc={'gai:8': 170}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 04:21:48–04:24:20  n=161  rc={'ok': 134, 'gai:8': 27}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_025356_gen/blocks_20261115_042420.json
+{"session_id": "macos_google_20261115_025356", "generator_rc": 0, "port53_packets_in_capture": 50, "resolver_tcp_packets": 29962, "resolver_quic_packets": 0}
+=== 2026-11-15 04:25:32 exit 0
+=== 2026-11-15 04:35:32 start
+precheck transport=tcp tcp=148 quic=0
+[20261115_043532] resolver=google (8.8.8.8) iface=en0 seed=1114932102 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_043532.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'dga', 'benign', 'dga', 'benign', 'benign', 'dga', 'benign']
+block 1/16 label=benign family=None
+  [benign  ] 04:35:45–04:38:16  n=178  rc={'gai:8': 28, 'ok': 150}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 04:41:36–04:44:06  n=165  rc={'ok': 13, 'gai:8': 152}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 04:47:27–04:49:57  n=172  rc={'gai:8': 172}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 04:53:17–04:55:48  n=163  rc={'gai:8': 163}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 04:59:08–05:01:39  n=179  rc={'gai:8': 179}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 05:04:59–05:07:29  n=165  rc={'ok': 139, 'gai:8': 26}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 05:10:49–05:13:19  n=170  rc={'ok': 148, 'gai:8': 22}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 05:16:39–05:19:10  n=172  rc={'ok': 146, 'gai:8': 26}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 05:22:30–05:25:01  n=174  rc={'gai:8': 174}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 05:28:22–05:30:52  n=162  rc={'gai:8': 151, 'ok': 11}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 05:34:12–05:36:42  n=179  rc={'gai:8': 25, 'ok': 154}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 05:40:03–05:42:33  n=164  rc={'gai:8': 164}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 05:45:53–05:48:23  n=172  rc={'ok': 149, 'gai:8': 23}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 05:51:43–05:54:14  n=173  rc={'gai:8': 32, 'ok': 141}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 05:57:34–06:00:04  n=171  rc={'gai:8': 171}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 06:03:25–06:05:55  n=172  rc={'ok': 136, 'gai:8': 36}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_043532_gen/blocks_20261115_060555.json
+{"session_id": "macos_google_20261115_043532", "generator_rc": 0, "port53_packets_in_capture": 68, "resolver_tcp_packets": 29429, "resolver_quic_packets": 0}
+=== 2026-11-15 06:07:06 exit 0
+=== 2026-11-15 06:17:07 start
+precheck transport=tcp tcp=143 quic=0
+[20261115_061707] resolver=google (8.8.8.8) iface=en0 seed=1114950277 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_061707.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'dga', 'benign', 'benign', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'dga', 'benign']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 06:17:20–06:19:50  n=172  rc={'gai:8': 172}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 06:23:10–06:25:41  n=170  rc={'gai:8': 160, 'ok': 10}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 06:29:01–06:31:31  n=172  rc={'ok': 136, 'gai:8': 36}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 06:34:51–06:37:21  n=167  rc={'ok': 138, 'gai:8': 29}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 06:40:41–06:43:12  n=171  rc={'ok': 149, 'gai:8': 22}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 06:46:32–06:49:03  n=175  rc={'gai:8': 26, 'ok': 149}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 06:52:23–06:54:53  n=183  rc={'ok': 147, 'gai:8': 36}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 06:58:13–07:00:44  n=166  rc={'gai:8': 166}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 07:04:04–07:06:35  n=177  rc={'ok': 157, 'gai:8': 20}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 07:09:55–07:12:26  n=173  rc={'gai:8': 165, 'ok': 8}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 07:15:46–07:18:17  n=180  rc={'ok': 154, 'gai:8': 26}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 07:21:37–07:24:08  n=153  rc={'gai:8': 153}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 07:27:28–07:29:58  n=183  rc={'gai:8': 183}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 07:33:18–07:35:49  n=174  rc={'gai:8': 163, 'ok': 11}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 07:39:09–07:41:39  n=177  rc={'gai:8': 177}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 07:44:59–07:47:29  n=170  rc={'ok': 149, 'gai:8': 21}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_061707_gen/blocks_20261115_074729.json
+{"session_id": "macos_google_20261115_061707", "generator_rc": 0, "port53_packets_in_capture": 56, "resolver_tcp_packets": 30862, "resolver_quic_packets": 0}
+=== 2026-11-15 07:48:41 exit 0
+=== 2026-11-15 07:58:41 start
+precheck transport=tcp tcp=144 quic=0
+[20261115_075842] resolver=google (8.8.8.8) iface=en0 seed=1114964412 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_075842.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign']
+block 1/16 label=benign family=None
+  [benign  ] 07:58:54–08:01:24  n=173  rc={'ok': 147, 'gai:8': 26}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 08:04:45–08:07:15  n=169  rc={'ok': 138, 'gai:8': 31}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 08:10:35–08:13:06  n=172  rc={'gai:8': 172}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 08:16:26–08:18:57  n=165  rc={'gai:8': 165}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 08:22:17–08:24:47  n=182  rc={'gai:8': 182}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 08:28:07–08:30:37  n=169  rc={'ok': 144, 'gai:8': 25}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 08:33:58–08:36:28  n=164  rc={'gai:8': 21, 'ok': 143}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 08:39:48–08:42:18  n=164  rc={'gai:8': 164}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 08:45:39–08:48:09  n=176  rc={'gai:8': 176}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 08:51:29–08:54:00  n=188  rc={'ok': 154, 'gai:8': 34}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 08:57:20–08:59:50  n=187  rc={'gai:8': 187}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 09:03:10–09:05:41  n=176  rc={'gai:8': 176}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 09:09:01–09:11:31  n=191  rc={'gai:8': 191}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 09:14:51–09:17:21  n=181  rc={'ok': 147, 'gai:8': 34}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 09:20:41–09:23:12  n=188  rc={'gai:8': 34, 'ok': 154}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 09:26:32–09:29:02  n=191  rc={'ok': 151, 'gai:8': 40}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_google_20261115_075842_gen/blocks_20261115_092902.json
+{"session_id": "macos_google_20261115_075842", "generator_rc": 0, "port53_packets_in_capture": 64, "resolver_tcp_packets": 33112, "resolver_quic_packets": 0}
+=== 2026-11-15 09:30:14 exit 0
+=== 2026-11-15 09:40:14 start
+precheck transport=tcp tcp=67 quic=0
+[20261115_094015] resolver=quad9 (9.9.9.9) iface=en0 seed=1114982585 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_094015.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'dga', 'dga', 'dga', 'benign', 'dga', 'benign', 'benign', 'benign', 'benign', 'dga', 'benign', 'benign', 'dga', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 09:40:32–09:43:02  n=187  rc={'ok': 152, 'gai:8': 35}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 09:46:22–09:48:53  n=176  rc={'gai:8': 162, 'ok': 14}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 09:52:13–09:54:43  n=190  rc={'gai:8': 190}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 09:58:03–10:00:33  n=195  rc={'gai:8': 195}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 10:03:53–10:06:24  n=188  rc={'gai:8': 188}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 10:09:44–10:12:14  n=185  rc={'ok': 153, 'gai:8': 32}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 10:15:34–10:18:04  n=187  rc={'gai:8': 187}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 10:21:24–10:23:55  n=176  rc={'ok': 145, 'gai:8': 31}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 10:27:15–10:29:45  n=185  rc={'ok': 152, 'gai:8': 33}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 10:33:05–10:35:36  n=183  rc={'ok': 155, 'gai:8': 28}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 10:38:56–10:41:26  n=190  rc={'ok': 157, 'gai:8': 33}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 10:44:46–10:47:16  n=184  rc={'gai:8': 184}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 10:50:36–10:53:07  n=179  rc={'ok': 147, 'gai:8': 32}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 10:56:27–10:58:57  n=187  rc={'ok': 147, 'gai:8': 40}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 11:02:18–11:04:48  n=176  rc={'gai:8': 176}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 11:08:08–11:10:38  n=184  rc={'gai:8': 184}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_094015_gen/blocks_20261115_111038.json
+{"session_id": "macos_quad9_20261115_094015", "generator_rc": 0, "port53_packets_in_capture": 60, "resolver_tcp_packets": 13914, "resolver_quic_packets": 0}
+=== 2026-11-15 11:11:50 exit 0
+=== 2026-11-15 11:21:50 start
+precheck transport=tcp tcp=55 quic=0
+[20261115_112151] resolver=quad9 (9.9.9.9) iface=en0 seed=1115000721 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_112151.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 11:22:03–11:24:34  n=196  rc={'gai:8': 196}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 11:27:54–11:30:24  n=178  rc={'gai:8': 156, 'ok': 22}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 11:33:44–11:36:14  n=187  rc={'ok': 155, 'gai:8': 32}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 11:39:35–11:42:05  n=185  rc={'ok': 147, 'gai:8': 38}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 11:45:25–11:47:56  n=182  rc={'ok': 154, 'gai:8': 28}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 11:51:16–11:53:46  n=161  rc={'gai:8': 150, 'ok': 11}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 11:57:06–11:59:36  n=170  rc={'ok': 146, 'gai:8': 24}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 12:02:56–12:05:27  n=170  rc={'gai:8': 170}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 12:08:47–12:11:18  n=181  rc={'gai:8': 181}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 12:14:38–12:17:08  n=162  rc={'gai:8': 152, 'ok': 10}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 12:20:28–12:23:00  n=181  rc={'gai:8': 29, 'ok': 152}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 12:26:20–12:28:50  n=153  rc={'ok': 126, 'gai:8': 27}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 12:32:10–12:34:41  n=179  rc={'ok': 145, 'gai:8': 34}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 12:38:01–12:40:31  n=182  rc={'ok': 14, 'gai:8': 168}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 12:43:51–12:46:21  n=184  rc={'ok': 153, 'gai:8': 31}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 12:49:42–12:52:12  n=185  rc={'gai:8': 185}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_112151_gen/blocks_20261115_125212.json
+{"session_id": "macos_quad9_20261115_112151", "generator_rc": 0, "port53_packets_in_capture": 84, "resolver_tcp_packets": 13435, "resolver_quic_packets": 0}
+=== 2026-11-15 12:53:23 exit 0
+=== 2026-11-15 13:03:24 start
+precheck transport=tcp tcp=54 quic=0
+[20261115_130324] resolver=quad9 (9.9.9.9) iface=en0 seed=1115018894 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_130324.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'dga', 'benign', 'dga', 'benign', 'benign', 'benign', 'dga', 'dga', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 13:03:37–13:06:07  n=171  rc={'gai:8': 171}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 13:09:27–13:11:58  n=186  rc={'gai:8': 26, 'ok': 160}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 13:15:18–13:17:48  n=181  rc={'gai:8': 181}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 13:21:08–13:23:39  n=166  rc={'ok': 136, 'gai:8': 30}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 13:26:59–13:29:30  n=179  rc={'gai:8': 179}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 13:32:50–13:35:20  n=168  rc={'ok': 146, 'gai:8': 22}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 13:38:40–13:41:11  n=171  rc={'ok': 142, 'gai:8': 29}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 13:44:32–13:47:02  n=148  rc={'gai:8': 26, 'ok': 122}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 13:50:22–13:52:53  n=177  rc={'gai:8': 177}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 13:56:13–13:58:43  n=168  rc={'gai:8': 154, 'ok': 14}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 14:02:03–14:04:34  n=169  rc={'gai:8': 35, 'ok': 134}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 14:07:54–14:10:24  n=181  rc={'ok': 152, 'gai:8': 29}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 14:13:44–14:16:15  n=187  rc={'gai:8': 187}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 14:19:35–14:22:05  n=187  rc={'gai:8': 23, 'ok': 164}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 14:25:25–14:27:55  n=183  rc={'gai:8': 183}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 14:31:15–14:33:46  n=189  rc={'gai:8': 189}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_130324_gen/blocks_20261115_143346.json
+{"session_id": "macos_quad9_20261115_130324", "generator_rc": 0, "port53_packets_in_capture": 64, "resolver_tcp_packets": 11964, "resolver_quic_packets": 0}
+=== 2026-11-15 14:34:57 exit 0
+=== 2026-11-15 14:44:57 start
+precheck transport=tcp tcp=53 quic=0
+[20261115_144457] resolver=quad9 (9.9.9.9) iface=en0 seed=1115033027 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_144457.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'benign', 'benign', 'benign', 'benign', 'dga', 'dga', 'dga', 'dga', 'benign', 'benign', 'dga', 'dga', 'benign', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 14:45:10–14:47:40  n=187  rc={'gai:8': 186, 'ok': 1}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 14:51:01–14:53:31  n=171  rc={'ok': 143, 'gai:8': 28}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 14:56:51–14:59:22  n=135  rc={'ok': 111, 'gai:8': 24}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 15:02:42–15:05:12  n=177  rc={'ok': 142, 'gai:8': 35}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 15:08:32–15:11:03  n=139  rc={'ok': 118, 'gai:8': 21}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 15:14:23–15:16:54  n=175  rc={'ok': 137, 'gai:8': 38}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 15:20:14–15:22:44  n=172  rc={'gai:8': 172}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 15:26:04–15:28:34  n=165  rc={'gai:8': 165}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 15:31:54–15:34:25  n=182  rc={'gai:8': 182}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 15:37:45–15:40:16  n=165  rc={'gai:8': 149, 'ok': 16}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 15:43:36–15:46:06  n=171  rc={'ok': 145, 'gai:8': 26}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 15:49:27–15:51:57  n=174  rc={'ok': 146, 'gai:8': 28}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 15:55:17–15:57:48  n=174  rc={'gai:8': 174}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 16:01:08–16:03:38  n=175  rc={'gai:8': 163, 'ok': 12}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 16:06:58–16:09:28  n=170  rc={'ok': 139, 'gai:8': 31}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 16:12:48–16:15:18  n=175  rc={'gai:8': 175}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_144457_gen/blocks_20261115_161518.json
+{"session_id": "macos_quad9_20261115_144457", "generator_rc": 0, "port53_packets_in_capture": 70, "resolver_tcp_packets": 12002, "resolver_quic_packets": 0}
+=== 2026-11-15 16:16:30 exit 0
+=== 2026-11-15 16:26:30 start
+precheck transport=tcp tcp=55 quic=0
+[20261115_162631] resolver=quad9 (9.9.9.9) iface=en0 seed=1115051201 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_162631.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'benign', 'dga', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign', 'benign', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 16:26:44–16:29:14  n=167  rc={'gai:8': 31, 'ok': 136}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 16:32:35–16:35:05  n=170  rc={'ok': 146, 'gai:8': 24}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 16:38:25–16:40:55  n=166  rc={'gai:8': 166}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 16:44:15–16:46:46  n=168  rc={'ok': 139, 'gai:8': 29}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 16:50:06–16:52:36  n=177  rc={'gai:8': 177}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 16:55:56–16:58:26  n=171  rc={'ok': 140, 'gai:8': 31}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 17:01:46–17:04:17  n=180  rc={'gai:8': 180}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 17:07:37–17:10:07  n=173  rc={'gai:8': 173}
+  gap 200s
+block 9/16 label=dga family=zloader
+  [dga:zloader] 17:13:27–17:15:58  n=171  rc={'gai:8': 171}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 17:19:18–17:21:48  n=161  rc={'gai:8': 148, 'ok': 13}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 17:25:09–17:27:39  n=173  rc={'gai:8': 173}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 17:30:59–17:33:29  n=177  rc={'ok': 143, 'gai:8': 34}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 17:36:50–17:39:20  n=175  rc={'ok': 155, 'gai:8': 20}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 17:42:40–17:45:11  n=147  rc={'ok': 117, 'gai:8': 30}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 17:48:31–17:51:02  n=168  rc={'ok': 137, 'gai:8': 31}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 17:54:22–17:56:53  n=189  rc={'gai:8': 189}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_162631_gen/blocks_20261115_175653.json
+{"session_id": "macos_quad9_20261115_162631", "generator_rc": 0, "port53_packets_in_capture": 78, "resolver_tcp_packets": 11809, "resolver_quic_packets": 0}
+=== 2026-11-15 17:58:04 exit 0
+=== 2026-11-15 18:08:04 start
+precheck transport=tcp tcp=51 quic=0
+[20261115_180804] resolver=quad9 (9.9.9.9) iface=en0 seed=1115069374 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_180804.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'benign', 'benign', 'dga', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 18:08:17–18:10:48  n=173  rc={'gai:8': 173}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 18:14:08–18:16:38  n=173  rc={'ok': 145, 'gai:8': 28}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 18:19:59–18:22:29  n=179  rc={'gai:8': 34, 'ok': 145}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 18:25:49–18:28:20  n=184  rc={'gai:8': 184}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 18:31:40–18:34:11  n=192  rc={'gai:8': 30, 'ok': 162}
+  gap 200s
+block 6/16 label=dga family=qsnatch
+  [dga:qsnatch] 18:37:31–18:40:01  n=178  rc={'gai:8': 166, 'ok': 12}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 18:43:21–18:45:52  n=181  rc={'gai:8': 181}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 18:49:12–18:51:43  n=190  rc={'gai:8': 190}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 18:55:03–18:57:33  n=178  rc={'ok': 148, 'gai:8': 30}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 19:00:53–19:03:24  n=186  rc={'ok': 153, 'gai:8': 33}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 19:06:44–19:09:14  n=181  rc={'ok': 152, 'gai:8': 29}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 19:12:34–19:15:05  n=191  rc={'gai:8': 191}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 19:18:25–19:20:56  n=149  rc={'ok': 132, 'gai:8': 17}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 19:24:16–19:26:47  n=181  rc={'ok': 144, 'gai:8': 37}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 19:30:07–19:32:38  n=191  rc={'gai:8': 191}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 19:35:59–19:38:29  n=176  rc={'gai:8': 176}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_quad9_20261115_180804_gen/blocks_20261115_193829.json
+{"session_id": "macos_quad9_20261115_180804", "generator_rc": 0, "port53_packets_in_capture": 76, "resolver_tcp_packets": 13708, "resolver_quic_packets": 0}
+=== 2026-11-15 19:39:41 exit 0
+=== 2026-11-15 19:49:41 STOP file found, campaign ended
+=== 2026-11-15 19:50:33 start
+precheck transport=tcp tcp=167 quic=0
+[20261115_195033] resolver=cloudflare (1.1.1.1) iface=en0 seed=1115083603 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_195033.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'benign', 'dga', 'dga', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'benign', 'dga', 'dga', 'benign']
+block 1/16 label=benign family=None
+  [benign  ] 19:50:46–19:53:16  n=185  rc={'ok': 155, 'gai:8': 30}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 19:56:36–19:59:07  n=188  rc={'ok': 154, 'gai:8': 34}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 20:02:27–20:04:58  n=169  rc={'gai:8': 169}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 20:08:18–20:10:48  n=173  rc={'gai:8': 173}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 20:14:08–20:16:39  n=178  rc={'ok': 147, 'gai:8': 31}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 20:19:59–20:22:30  n=168  rc={'ok': 139, 'gai:8': 29}
+  gap 200s
+block 7/16 label=benign family=None
+  [benign  ] 20:25:50–20:28:21  n=166  rc={'ok': 142, 'gai:8': 24}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 20:31:41–20:34:11  n=172  rc={'gai:8': 172}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 20:37:31–20:40:02  n=193  rc={'ok': 170, 'gai:8': 23}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 20:43:22–20:45:52  n=180  rc={'gai:8': 168, 'ok': 12}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 20:49:12–20:51:42  n=185  rc={'gai:8': 185}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 20:55:02–20:57:33  n=191  rc={'gai:8': 191}
+  gap 200s
+block 13/16 label=benign family=None
+  [benign  ] 21:00:53–21:03:24  n=181  rc={'ok': 148, 'gai:8': 33}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 21:06:44–21:09:15  n=183  rc={'gai:8': 171, 'ok': 12}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 21:12:35–21:15:06  n=184  rc={'gai:8': 184}
+  gap 200s
+block 16/16 label=benign family=None
+  [benign  ] 21:18:26–21:20:56  n=184  rc={'ok': 147, 'gai:8': 37}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_195033_gen/blocks_20261115_212056.json
+{"session_id": "macos_cloudflare_20261115_195033", "generator_rc": 0, "port53_packets_in_capture": 66, "resolver_tcp_packets": 18765, "resolver_quic_packets": 0}
+=== 2026-11-15 21:22:09 exit 0
+=== 2026-11-15 21:32:09 start
+precheck transport=tcp tcp=119 quic=0
+[20261115_213209] resolver=cloudflare (1.1.1.1) iface=en0 seed=1115101779 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_213209.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['dga', 'benign', 'benign', 'benign', 'dga', 'benign', 'dga', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'benign', 'dga']
+block 1/16 label=dga family=zloader
+  [dga:zloader] 21:32:22–21:34:52  n=189  rc={'gai:8': 189}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 21:38:13–21:40:43  n=183  rc={'gai:8': 31, 'ok': 152}
+  gap 200s
+block 3/16 label=benign family=None
+  [benign  ] 21:44:03–21:46:34  n=183  rc={'ok': 150, 'gai:8': 33}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 21:49:54–21:52:25  n=181  rc={'gai:8': 32, 'ok': 149}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 21:55:45–21:58:15  n=191  rc={'gai:8': 190, 'ok': 1}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 22:01:36–22:04:06  n=181  rc={'ok': 144, 'gai:8': 37}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 22:07:26–22:09:56  n=192  rc={'gai:8': 192}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 22:13:16–22:15:46  n=186  rc={'ok': 152, 'gai:8': 34}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 22:19:07–22:21:37  n=176  rc={'ok': 141, 'gai:8': 35}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 22:24:57–22:27:28  n=182  rc={'gai:8': 159, 'ok': 23}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 22:30:48–22:33:19  n=189  rc={'ok': 159, 'gai:8': 30}
+  gap 200s
+block 12/16 label=dga family=flubot
+  [dga:flubot] 22:36:39–22:39:09  n=187  rc={'gai:8': 187}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 22:42:30–22:45:00  n=186  rc={'gai:8': 186}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 22:48:20–22:50:52  n=176  rc={'gai:8': 167, 'ok': 9}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 22:54:13–22:56:43  n=189  rc={'ok': 162, 'gai:8': 27}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 23:00:03–23:02:34  n=188  rc={'gai:8': 188}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_213209_gen/blocks_20261115_230234.json
+{"session_id": "macos_cloudflare_20261115_213209", "generator_rc": 0, "port53_packets_in_capture": 84, "resolver_tcp_packets": 19204, "resolver_quic_packets": 0}
+=== 2026-11-15 23:03:46 exit 0
+=== 2026-11-15 23:13:47 start
+precheck transport=tcp tcp=121 quic=0
+[20261115_231347] resolver=cloudflare (1.1.1.1) iface=en0 seed=1115119917 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_231347.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'benign', 'dga', 'benign', 'benign', 'benign', 'dga', 'dga', 'benign', 'benign', 'dga', 'benign', 'dga', 'dga', 'dga', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 23:14:00–23:16:30  n=183  rc={'ok': 145, 'gai:8': 38}
+  gap 200s
+block 2/16 label=benign family=None
+  [benign  ] 23:19:50–23:22:21  n=190  rc={'ok': 149, 'gai:8': 41}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 23:25:41–23:28:11  n=189  rc={'gai:8': 189}
+  gap 200s
+block 4/16 label=benign family=None
+  [benign  ] 23:31:31–23:34:02  n=185  rc={'gai:8': 35, 'ok': 150}
+  gap 200s
+block 5/16 label=benign family=None
+  [benign  ] 23:37:22–23:39:53  n=177  rc={'ok': 150, 'gai:8': 27}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 23:43:13–23:45:43  n=184  rc={'gai:8': 38, 'ok': 146}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 23:49:03–23:51:34  n=190  rc={'gai:8': 190}
+  gap 200s
+block 8/16 label=dga family=flubot
+  [dga:flubot] 23:54:54–23:57:24  n=184  rc={'gai:8': 184}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 00:00:44–00:03:15  n=181  rc={'ok': 144, 'gai:8': 37}
+  gap 200s
+block 10/16 label=benign family=None
+  [benign  ] 00:06:35–00:09:05  n=185  rc={'ok': 159, 'gai:8': 26}
+  gap 200s
+block 11/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 00:12:25–00:14:55  n=188  rc={'gai:8': 188}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 00:18:15–00:20:46  n=180  rc={'ok': 151, 'gai:8': 29}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 00:24:06–00:26:36  n=189  rc={'gai:8': 189}
+  gap 200s
+block 14/16 label=dga family=qsnatch
+  [dga:qsnatch] 00:29:56–00:32:27  n=183  rc={'gai:8': 168, 'ok': 15}
+  gap 200s
+block 15/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 00:35:47–00:38:17  n=185  rc={'gai:8': 185}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 00:41:37–00:44:08  n=178  rc={'gai:8': 178}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261115_231347_gen/blocks_20261116_004408.json
+{"session_id": "macos_cloudflare_20261115_231347", "generator_rc": 0, "port53_packets_in_capture": 74, "resolver_tcp_packets": 17623, "resolver_quic_packets": 0}
+=== 2026-11-16 00:45:20 exit 0
+=== 2026-11-16 00:55:20 start
+precheck transport=tcp tcp=77 quic=0
+[20261116_005521] resolver=cloudflare (1.1.1.1) iface=en0 seed=1115894091 -> /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261116_005521.pcapng
+WARNING: scutil --dns does not show an HTTPS/DoH resolver. Install the profile first.
+block order: ['benign', 'dga', 'dga', 'dga', 'dga', 'benign', 'dga', 'benign', 'benign', 'dga', 'benign', 'benign', 'dga', 'benign', 'benign', 'dga']
+block 1/16 label=benign family=None
+  [benign  ] 00:55:33–00:58:04  n=172  rc={'ok': 141, 'gai:8': 31}
+  gap 200s
+block 2/16 label=dga family=qsnatch
+  [dga:qsnatch] 01:01:24–01:03:55  n=170  rc={'gai:8': 155, 'ok': 15}
+  gap 200s
+block 3/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 01:07:15–01:09:45  n=175  rc={'gai:8': 175}
+  gap 200s
+block 4/16 label=dga family=flubot
+  [dga:flubot] 01:13:06–01:15:37  n=166  rc={'gai:8': 166}
+  gap 200s
+block 5/16 label=dga family=zloader
+  [dga:zloader] 01:18:57–01:21:27  n=174  rc={'gai:8': 173, 'ok': 1}
+  gap 200s
+block 6/16 label=benign family=None
+  [benign  ] 01:24:47–01:27:18  n=170  rc={'gai:8': 32, 'ok': 138}
+  gap 200s
+block 7/16 label=dga family=bazarbackdoor
+  [dga:bazarbackdoor] 01:30:38–01:33:09  n=177  rc={'gai:8': 177}
+  gap 200s
+block 8/16 label=benign family=None
+  [benign  ] 01:36:29–01:39:00  n=170  rc={'ok': 141, 'gai:8': 29}
+  gap 200s
+block 9/16 label=benign family=None
+  [benign  ] 01:42:20–01:44:50  n=170  rc={'ok': 148, 'gai:8': 22}
+  gap 200s
+block 10/16 label=dga family=qsnatch
+  [dga:qsnatch] 01:48:10–01:50:41  n=174  rc={'gai:8': 165, 'ok': 9}
+  gap 200s
+block 11/16 label=benign family=None
+  [benign  ] 01:54:01–01:56:31  n=172  rc={'ok': 145, 'gai:8': 27}
+  gap 200s
+block 12/16 label=benign family=None
+  [benign  ] 01:59:51–02:02:22  n=170  rc={'gai:8': 35, 'ok': 135}
+  gap 200s
+block 13/16 label=dga family=zloader
+  [dga:zloader] 02:05:42–02:08:13  n=171  rc={'gai:8': 171}
+  gap 200s
+block 14/16 label=benign family=None
+  [benign  ] 02:11:33–02:14:04  n=167  rc={'ok': 146, 'gai:8': 21}
+  gap 200s
+block 15/16 label=benign family=None
+  [benign  ] 02:17:24–02:19:55  n=174  rc={'ok': 146, 'gai:8': 28}
+  gap 200s
+block 16/16 label=dga family=flubot
+  [dga:flubot] 02:23:15–02:25:46  n=174  rc={'gai:8': 174}
+wrote /Users/tutruong/Desktop/Paper03-DNS-over-HTTPS/Code/data/csv_from_pcap/os_doh_client/macos/pcap/macos_cloudflare_20261116_005521_gen/blocks_20261116_022546.json
+{"session_id": "macos_cloudflare_20261116_005521", "generator_rc": 0, "port53_packets_in_capture": 68, "resolver_tcp_packets": 15070, "resolver_quic_packets": 0}
+=== 2026-11-16 02:26:58 exit 0
+=== 2026-11-16 02:36:58 STOP file found, campaign ended
+=== 2026-11-20 09:51:57 STOP file found, campaign ended

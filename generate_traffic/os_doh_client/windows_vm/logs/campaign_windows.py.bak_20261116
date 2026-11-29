@@ -1,0 +1,44 @@
+"""
+Windows VM campaign: rotate resolvers (cloudflare -> google -> quad9 -> ...) so each resolver is sampled
+at different times of day, until each has TARGET complete sessions (generator rc 0, no QUIC, no port 53).
+After each session a de-duplicated copy of the pktmon capture is written next to it (editcap -D 8;
+pktmon logs each packet once per stack component, 4 copies). Stop: create logs/STOP (after current session).
+"""
+import glob, json, os, subprocess, sys, time
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..', 'Code', 'data', 'csv_from_pcap', 'os_doh_client', 'windows', 'pcap'))
+TARGET, ORDER = 6, ['cloudflare', 'google', 'quad9']
+
+
+def good(res):
+    n = 0
+    for f in glob.glob(f'{OUT}/session_win_{res}_*.json'):
+        m = json.load(open(f))
+        n += (m.get('generator_rc') == 0 and m.get('resolver_quic_packets') == 0 and m.get('port53_packets_in_capture') == 0
+              and m.get('audit_bridge_port53') == 0)
+    return n
+
+
+def dedup():
+    for p in glob.glob(f'{OUT}/win_*.pcapng'):
+        if p.endswith('_dedup.pcapng'): continue
+        d = p[:-7] + '_dedup.pcapng'
+        if not os.path.exists(d): subprocess.run(['editcap', '-D', '8', p, d], capture_output=True)
+
+
+fails, i = 0, 0
+while not os.path.exists(os.path.join(HERE, 'logs', 'STOP')):
+    todo = [r for r in ORDER if good(r) < TARGET]
+    if not todo: print('campaign complete', {r: good(r) for r in ORDER}, flush=True); break
+    res = todo[i % len(todo)]
+    print(f'=== {time.strftime("%Y-%m-%d %H:%M:%S")} start {res} (have {good(res)})', flush=True)
+    rc = subprocess.run([sys.executable, os.path.join(HERE, 'run_session_windows.py'), '--resolver', res]).returncode
+    print(f'=== {time.strftime("%Y-%m-%d %H:%M:%S")} exit {rc}', flush=True)
+    dedup()
+    if rc == 0: fails = 0; i += 1; time.sleep(600)
+    else:
+        fails += 1
+        if fails >= 5: print('5 consecutive failures; stopping', flush=True); break
+        time.sleep(300)
+else:
+    print('STOP file found', flush=True)
